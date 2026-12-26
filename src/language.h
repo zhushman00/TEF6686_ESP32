@@ -3,7 +3,7 @@
 
 // [number of languages][number of texts]
 
-static const char* const myLanguage[22][301] PROGMEM = {
+static const char* const myLanguage[23][387] PROGMEM = {
   { "English", // English
     "Rotary direction changed", // 1
     "Please release button", // 2
@@ -49,7 +49,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Error! No RDS signal", // 42
     "Softmute FM", // 43
     "Softmute AM", // 44
-    "Beep at band edge", // 45
+    "Audio feedback", // 45
     "Region", // 46
     "Europe", // 47
     "USA", // 48
@@ -173,14 +173,14 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Identifier", // 166
     "Purchase", // 167
     "Get data", // 168
-    "MW default stepsize", // 169
+    "LW/MW default stepsize", // 169
     "Tangerine", // 170
     "Ocean", // 171
     "Indigo", // 172
     "Battery options", // 173
     "Show voltage", // 174
     "Show percentage", // 175
-    "RT buffering", // 176
+    "Show raw RT", // 176
     "Main settings", // 177
     "Audio settings", // 178
     "Display settings", // 179
@@ -227,7 +227,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Correct PI", // 220
     "Signal", // 221
     "Mute audio\nwhile scanning", // 222
-    "AIR", // 223
+    "VHF", // 223
     "5 sec. bandbutton press", // 224
     "Power off", // 225
     "Screen off", // 226
@@ -304,7 +304,68 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Auto DST on NTP time", // 297
     "Set NTP time offset", // 298
     "The logbook contains over 130 entries, which the viewer cannot process. Please download the CSV file to process it.", // 299
-    "Canada" // 300
+    "Canada", // 300
+    "Connect this device to a WiFi network to enable remote features.", // 301
+    "Configure WiFi", // 302
+    "Hidden network", // 303
+    "WiFi Network Name", // 304
+    "Enter SSID or tap a network above", // 305
+    "Password", // 306
+    "Enter password", // 307
+    "Save and Connect", // 308
+    "Scan again", // 309
+    "Connecting to", // 310
+    "Connected to", // 311
+    "You may now close this page.", // 312
+    "Could not connect to", // 313
+    "Click here to try again", // 314
+    "Options", // 315
+    "Select WiFi", // 316
+    "No networks found. Refresh to scan again.", // 317
+    "Credentials Saved", // 318
+    "Set XDRGTK password (max 8 characters)", // 319
+    "Set rabbitears.info live bandscan user ID", // 320
+    "Set rabbitears.info password", // 321
+    "ID", // 322
+    "DHCP", // 323
+    "IP address", // 324
+    "Subnet mask", // 325
+    "Gateway", // 326
+    "Direct tuning", // 327
+    "Battery almost empty", // 328
+    "PRESS ANY BUTTON TO CLOSE", // 329
+    "Input settings", // 330
+    "Frequency keypad", // 331
+    "INPUT", // 332
+    "MODE: BACK", // 333
+    "Device settings", // 334
+    "DEVICE", // 335
+    "Screen settings", // 336
+    "SCREEN", // 337
+    "Reverse encoder", // 338
+    "Optical encoder", // 339
+    "Flip screen 180°", // 340
+    "Invert colors", // 341
+    "Analog meter", // 342
+    "Factory reset", // 343
+    "No", // 344
+    "Yes", // 345
+    "Start calibration?", // 346
+    "Erase settings\nand presets?", // 347
+    "Release all\ncontrols", // 348
+    "Full scale", // 349
+    "ARS display", // 350
+    "On + morse", // 351
+    "Download EiBi schedule", // 352
+    "Downloading", // 353
+    "Download failed", // 354
+    "PI squelch", // 355
+    "EON TA switch", // 356
+    "Fixed", // 357
+    "Scanning spectrum", "Free", // 358-359
+    "Theme editor", "Save", "Reset", "Base", "New", "Edit", "Delete", "General", "Frequency", "Signal", "Indicators", "Primary", "Secondary", "Frame", "Inactive", "Background", "Active", "High", "Low", "Dropout", "Palette", "Discard", "Empty", "Name", // 360-383
+    "method", "lists", // 384-385
+    "Games" // 386
   },
 
   { "Nederlands", // Dutch
@@ -352,7 +413,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Fout! Geen RDS!", // 42
     "Softmute FM", // 43
     "Softmute AM", // 44
-    "Piep op bandeinde", // 45
+    "Audio feedback", // 45
     "Regio", // 46
     "Europa", // 47
     "USA", // 48
@@ -476,14 +537,14 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Identificatie", // 166
     "Aankoop", // 167
     "Verkrijg data", // 168
-    "MW standaard\nstapgrootte", // 169
+    "LW/MW standaard\nstapgrootte", // 169
     "Tangerine", // 170
     "Ocean", // 171
     "Indigo", // 172
     "Batterij weergave", // 173
     "Toon spanning", // 174
     "Toon percentage", // 175
-    "RT buffer", // 176
+    "Toon ruwe RT", // 176
     "Algemeen", // 177
     "Audio", // 178
     "Weergave", // 179
@@ -530,7 +591,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Correcte PI", // 220
     "Signaal", // 221
     "Geen geluid\ntijdens scannen", // 222
-    "AIR", // 223
+    "VHF", // 223
     "5 sec.\nbandbutton ingedrukt", // 224
     "Uitschakelen", // 225
     "Scherm uit", // 226
@@ -607,7 +668,68 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Auto zomertijd\nop NTP tijd", // 297
     "NTP tijdverschil\ninstellen", // 298
     "Het logboek bevat meer dan 130 items, die de viewer niet kan verwerken. Download alstublieft het CSV-bestand om het te bekijken.", // 299
-    "Canada" // 300
+    "Canada", // 300
+    "Configureer de verbinding met een WiFi netwerk.<br>Hierna zal de radio automatisch proberen verbinding te maken.", // 301
+    "WiFi configureren", // 302
+    "Verborgen netwerk", // 303
+    "WiFi netwerknaam", // 304
+    "Voer SSID in of klik op een netwerk", // 305
+    "Wachtwoord", // 306
+    "Voer wachtwoord in", // 307
+    "Opslaan en verbinden", // 308
+    "Opnieuw zoeken", // 309
+    "Verbinden met", // 310
+    "Verbonden met", // 311
+    "Je kunt deze pagina sluiten.", // 312
+    "Kan niet verbinden met", // 313
+    "Klik hier om opnieuw te proberen", // 314
+    "Opties", // 315
+    "Selecteer WiFi", // 316
+    "Geen netwerken gevonden. Ververs om opnieuw te zoeken.", // 317
+    "Gegevens opgeslagen", // 318
+    "Voer XDRGTK wachtwoord (max 8 karakters) in", // 319
+    "Voer rabbitears.info live bandscan user ID in", // 320
+    "Voer rabbitears.info wachtwoord in", // 321
+    "ID", // 322
+    "DHCP", // 323
+    "IP-adres", // 324
+    "Subnetmasker", // 325
+    "Gateway", // 326
+    "Directe frequentieinvoer", // 327
+    "Batterij bijna leeg", // 328
+    "DRUK OP EEN KNOP OM TE SLUITEN", // 329
+    "Invoerinstellingen", // 330
+    "Frequentietoetsen", // 331
+    "INVOER", // 332
+    "MODE: TERUG", // 333
+    "Apparaatinstellingen", // 334
+    "APPARAAT", // 335
+    "Scherminstellingen", // 336
+    "SCHERM", // 337
+    "Draairichting omkeren", // 338
+    "Optische encoder", // 339
+    "Scherm 180° draaien", // 340
+    "Kleuren omkeren", // 341
+    "Analoge meter", // 342
+    "Fabrieksreset", // 343
+    "Nee", // 344
+    "Ja", // 345
+    "Kalibratie starten?", // 346
+    "Instellingen en\nzenders wissen?", // 347
+    "Laat alle\nbedieningen los", // 348
+    "Volle uitslag", // 349
+    "ARS display", // 350
+    "Aan + morse", // 351
+    "EiBi-schema downloaden", // 352
+    "Downloaden", // 353
+    "Download mislukt", // 354
+    "PI-squelch", // 355
+    "EON TA-omschakeling", // 356
+    "Vast", // 357
+    "Spectrum scannen", "Vrij", // 358-359
+    "Thema bewerken", "Opslaan", "Herstel", "Basis", "Nieuw", "Bewerken", "Verwijderen", "Algemeen", "Frequentie", "Signaal", "Indicatoren", "Primair", "Secundair", "Kader", "Inactief", "Achtergrond", "Actief", "Hoog", "Laag", "Uitval", "Palet", "Negeren", "Leeg", "Naam", // 360-383
+    "methode", "lijsten", // 384-385
+    "Spellen" // 386
   },
 
   { "Polski", // Polish
@@ -655,7 +777,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Błąd! Brak sygnału RDS", // 42
     "Łagodne wyciszanie FM", // 43
     "Łagodne wyciszanie AM", // 44
-    "Beep na krawędzi pasma", // 45
+    "Sygnały dźwiękowe", // 45
     "Region", // 46
     "Europa", // 47
     "USA", // 48
@@ -779,14 +901,14 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Identyfikator", // 166
     "Zakup", // 167
     "Pobierz dane", // 168
-    "Domyślny krok MW", // 169
+    "Domyślny krok LW/MW", // 169
     "Mandarynka", // 170
     "Ocean", // 171
     "Indygo", // 172
     "Opcje baterii", // 173
     "Pokaż napięcie", // 174
     "Pokaż procent naład.", // 175
-    "Buforowanie RT", // 176
+    "Pokaż surowy RT", // 176
     "Główne ustawienia", // 177
     "Ustawienia dźwięku", // 178
     "Ustawienia wyświetlacza", // 179
@@ -833,7 +955,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Poprawne PI", // 220
     "Sygnał", // 221
     "Wycisz dźwięk\npodczas skanowania", // 222
-    "AIR", // 223
+    "VHF", // 223
     "5 sek. naciśnięcie przyc. BAND", // 224
     "Wyłącz", // 225
     "Wyłącz ekran", // 226
@@ -910,7 +1032,68 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Auto czas letni wg NTP", // 297
     "Ustaw odchyl. czasu NTP", // 298
     "Wykaz zawiera ponad 130 wpisów, których przeglądarka nie może pokazać. Pobierz plik CSV, aby je przetworzyć.", // 299
-    "Kanada" // 300
+    "Kanada", // 300
+    "Połącz to urządzenie z siecią WiFi, aby włączyć funkcje zdalne.", // 301
+    "Konfiguruj WiFi", // 302
+    "Ukryta sieć", // 303
+    "Nazwa sieci WiFi", // 304
+    "Wpisz SSID lub wybierz sieć powyżej", // 305
+    "Hasło", // 306
+    "Wpisz hasło", // 307
+    "Zapisz i połącz", // 308
+    "Skanuj ponownie", // 309
+    "Łączenie z", // 310
+    "Połączono z", // 311
+    "Możesz teraz zamknąć tę stronę.", // 312
+    "Nie można połączyć z", // 313
+    "Kliknij tutaj, aby spróbować ponownie", // 314
+    "Opcje", // 315
+    "Wybierz WiFi", // 316
+    "Nie znaleziono sieci. Odśwież, aby skanować ponownie.", // 317
+    "Dane zapisane", // 318
+    "Ustaw hasło XDRGTK (maks. 8 znaków)", // 319
+    "Ustaw ID użytkownika rabbitears.info", // 320
+    "Ustaw hasło rabbitears.info", // 321
+    "ID", // 322
+    "DHCP", // 323
+    "IP address", // 324
+    "Subnet mask", // 325
+    "Gateway", // 326
+    "Bezpośrednie strojenie", // 327
+    "Battery almost empty", // 328
+    "PRESS ANY BUTTON TO CLOSE", // 329
+    "Ustawienia wejścia", // 330
+    "Klawiatura częst.", // 331
+    "WEJŚCIE", // 332
+    "MODE: WSTECZ", // 333
+    "Ustawienia urządzenia", // 334
+    "URZĄDZENIE", // 335
+    "Ustawienia ekranu", // 336
+    "EKRAN", // 337
+    "Odwróć kierunek", // 338
+    "Enkoder optyczny", // 339
+    "Obróć ekran o 180°", // 340
+    "Odwróć kolory", // 341
+    "Miernik analogowy", // 342
+    "Reset fabryczny", // 343
+    "Nie", // 344
+    "Tak", // 345
+    "Rozpocząć kalibrację?", // 346
+    "Usunąć ustawienia\ni zapisane stacje?", // 347
+    "Zwolnij wszystkie\nprzyciski", // 348
+    "Pełna skala", // 349
+    "ARS display", // 350
+    "Włącz. + morse", // 351
+    "Pobierz harmonogram EiBi", // 352
+    "Pobieranie", // 353
+    "Błąd pobierania", // 354
+    "Blokada PI", // 355
+    "Przełączanie EON TA", // 356
+    "Stały", // 357
+    "Skanowanie widma", "Wolne", // 358-359
+    "Edytor motywu", "Zapisz", "Resetuj", "Baza", "Nowy", "Edytuj", "Usuń", "Ogólne", "Częstotliwość", "Sygnał", "Wskaźniki", "Główny", "Dodatkowy", "Ramka", "Nieaktywny", "Tło", "Aktywny", "Wysoki", "Niski", "Zanik", "Paleta", "Odrzuć", "Puste", "Nazwa", // 360-383
+    "metoda", "list", // 384-385
+    "Gry" // 386
   },
 
   { "Hrvatski", // Croatian
@@ -958,7 +1141,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Error! No RDS signal", // 42
     "Softmute FM", // 43
     "Softmute AM", // 44
-    "Beep na rubu frekv. opsega", // 45
+    "Zvučni signali", // 45
     "Regija", // 46
     "Europa", // 47
     "USA", // 48
@@ -1082,14 +1265,14 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Identifikator", // 166
     "Kupnja", // 167
     "Primi podatke", // 168
-    "MW zadana veličina koraka", // 169
+    "LW/MW zadana veličina koraka", // 169
     "Tangerine", // 170
     "Ocean", // 171
     "Indigo", // 172
     "Postavke za bateriju", // 173
     "Prikaži napon", // 174
     "Prikaži postotak", // 175
-    "RT pufer", // 176
+    "Prikaži sirovi RT", // 176
     "Glavno", // 177
     "Zvuk", // 178
     "Zaslon", // 179
@@ -1136,7 +1319,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Točan PI", // 220
     "Signal", // 221
     "Isključi zvuk\ntijekom skeniranja", // 222
-    "AIR", // 223
+    "VHF", // 223
     "Pritisnite tipku band 5 sekundi", // 224
     "Isključivanje", // 225
     "Isključi zaslon", // 226
@@ -1213,7 +1396,68 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Auto DST na NTP vremenu", // 297
     "Postavi NTP pomak vremena", // 298
     "Dnevnik sadrži preko 130 unosa, koje preglednik ne može obraditi. Preuzmite CSV datoteku za obradu.", // 299
-    "Canada" // 300
+    "Canada", // 300
+    "Povežite ovaj uređaj na WiFi mrežu za omogućavanje daljinskih funkcija.", // 301
+    "Konfiguriraj WiFi", // 302
+    "Skrivena mreža", // 303
+    "Naziv WiFi mreže", // 304
+    "Unesite SSID ili odaberite mrežu iznad", // 305
+    "Lozinka", // 306
+    "Unesite lozinku", // 307
+    "Spremi i poveži", // 308
+    "Skeniraj ponovo", // 309
+    "Povezivanje na", // 310
+    "Povezano na", // 311
+    "Sada možete zatvoriti ovu stranicu.", // 312
+    "Nije moguće povezati se na", // 313
+    "Kliknite ovdje za ponovni pokušaj", // 314
+    "Opcije", // 315
+    "Odaberi WiFi", // 316
+    "Mreže nisu pronađene. Osvježite za ponovno skeniranje.", // 317
+    "Podaci spremljeni", // 318
+    "Postavi XDRGTK lozinku (maks. 8 znakova)", // 319
+    "Postavi rabbitears.info korisničko ime", // 320
+    "Postavi rabbitears.info lozinku", // 321
+    "ID", // 322
+    "DHCP", // 323
+    "IP address", // 324
+    "Subnet mask", // 325
+    "Gateway", // 326
+    "Izravno ugađanje", // 327
+    "Battery almost empty", // 328
+    "PRESS ANY BUTTON TO CLOSE", // 329
+    "Postavke unosa", // 330
+    "Tipkovnica frekv.", // 331
+    "UNOS", // 332
+    "MODE: NATRAG", // 333
+    "Postavke uređaja", // 334
+    "UREĐAJ", // 335
+    "Postavke zaslona", // 336
+    "ZASLON", // 337
+    "Obrni smjer enkodera", // 338
+    "Optički enkoder", // 339
+    "Okreni zaslon 180°", // 340
+    "Obrni boje", // 341
+    "Analogni mjerač", // 342
+    "Tvorničke postavke", // 343
+    "Ne", // 344
+    "Da", // 345
+    "Pokrenuti kalibraciju?", // 346
+    "Obrisati postavke\ni spremljene postaje?", // 347
+    "Otpustite sve\nkontrole", // 348
+    "Puni otklon", // 349
+    "ARS display", // 350
+    "Uključeno + morse", // 351
+    "Preuzmi EiBi raspored", // 352
+    "Preuzimanje", // 353
+    "Preuzimanje neuspjelo", // 354
+    "PI squelch", // 355
+    "EON TA prebacivanje", // 356
+    "Fiksno", // 357
+    "Skeniranje spektra", "Slobodno", // 358-359
+    "Uredi temu", "Spremi", "Vrati", "Osnova", "Nova", "Uredi", "Izbriši", "Opće", "Frekvencija", "Signal", "Pokazatelji", "Glavna", "Sporedna", "Okvir", "Neaktivno", "Pozadina", "Aktivno", "Visoko", "Nisko", "Gubitak", "Paleta", "Odbaci", "Prazno", "Naziv", // 360-383
+    "metoda", "popisa", // 384-385
+    "Igre" // 386
   },
 
   { "Ελληνικά", // Greek
@@ -1261,7 +1505,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Δεν υπάρχει σήμα RDS!", // 42
     "Ήπια σίγαση FM", // 43
     "Ήπια σίγαση AM", // 44
-    "Ηχητικό σήμα στο όριο\nμπάντας", // 45
+    "Ηχητική ανάδραση", // 45
     "Περιοχή", // 46
     "Ευρώπη", // 47
     "Η.Π.Α.", // 48
@@ -1385,14 +1629,14 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Αναγνωριστικό", // 166
     "Αγορά", // 167
     "Λήψη δεδομένων", // 168
-    "Προεπιλεγμένο μέγεθος\nβήματος ΑΜ", // 169
+    "Προεπιλεγμένο μέγεθος\nβήματος LW/MW", // 169
     "Μανταρινί", // 170
     "Ωκεανός", // 171
     "Ινδικό", // 172
     "Επιλογές μπαταρίας", // 173
     "Εμφάνιση τάσης", // 174
     "Εμφάνιση ποσοστού", // 175
-    "RT προφόρτωση", // 176
+    "Εμφάνιση ακατέργαστου RT", // 176
     "Βασικές ρυθμίσεις", // 177
     "Ρυθμίσεις ήχου", // 178
     "Ρυθμίσεις εμφάνισης", // 179
@@ -1439,7 +1683,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Σωστό PI", // 220
     "Σήμα", // 221
     "Σίγαση ήχου\nκατά την ανίχνευση", // 222
-    "AIR", // 223
+    "VHF", // 223
     "Πιέση πλήκτρου\nμπάντας 5 δευτ.", // 224
     "Σβήσιμο", // 225
     "Σβήσιμο οθόνης", // 226
@@ -1498,8 +1742,8 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Εύρος", // 279
     "Πλήρης", // 280
     "Αναμονή μόνο σε\nυπάρξη σήματος", // 281
-    "Πιέστε την επισημασμένη\nγωνία για βαθμονόμηση", // 282
-    "της οθόνης αφής", // 283
+    "Πιέστε την επισημασμένη\nγωνία", // 282
+    "Βαθμονόμηση οθόνης αφής", // 283
     "Κρατήστε το BW για\nδιακοπή της DX σάρωσης", // 284
     "Επιλογή εύρους μπάντας", // 285
     "Το βιβλίο καταγραφών σας", // 286
@@ -1516,7 +1760,68 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Αυτόματο DST\nσε ώρα NTP", // 297
     "Ολίσθηση ώρας NTP", // 298
     "Το βιβλίο περιέχει πάνω από 130 καταγραφές, και είναι αδύνατη η επεξεργασία τους από το χρήστη. Κάντε λήψη του αρχείου CSV για να το επεξεργαστείτε.", // 299
-    "Καναδάς" // 300
+    "Καναδάς", // 300
+    "Συνδέστε αυτή τη συσκευή σε δίκτυο WiFi για ενεργοποίηση λειτουργιών.", // 301
+    "Ρύθμιση WiFi", // 302
+    "Κρυφό δίκτυο", // 303
+    "Όνομα δικτύου WiFi", // 304
+    "Εισάγετε SSID ή επιλέξτε δίκτυο", // 305
+    "Κωδικός πρόσβασης", // 306
+    "Εισάγετε κωδικό", // 307
+    "Αποθήκευση και σύνδεση", // 308
+    "Σάρωση ξανά", // 309
+    "Σύνδεση με", // 310
+    "Συνδεδεμένο με", // 311
+    "Μπορείτε να κλείσετε αυτή τη σελίδα.", // 312
+    "Αδύνατη η σύνδεση με", // 313
+    "Κάντε κλικ εδώ για να ξαναδοκιμάσετε", // 314
+    "Επιλογές", // 315
+    "Επιλογή WiFi", // 316
+    "Δεν βρέθηκαν δίκτυα. Ανανεώστε για σάρωση.", // 317
+    "Στοιχεία αποθηκεύτηκαν", // 318
+    "Ορισμός κωδικού XDRGTK (μέγ. 8 χαρακτήρες)", // 319
+    "Ορισμός ID χρήστη rabbitears.info", // 320
+    "Ορισμός κωδικού rabbitears.info", // 321
+    "ID", // 322
+    "DHCP", // 323
+    "IP address", // 324
+    "Subnet mask", // 325
+    "Gateway", // 326
+    "Άμεσος συντονισμός", // 327
+    "Battery almost empty", // 328
+    "PRESS ANY BUTTON TO CLOSE", // 329
+    "Ρυθμίσεις εισόδου", // 330
+    "Αριθμ. πληκτρολόγιο", // 331
+    "ΕΙΣΟΔΟΣ", // 332
+    "MODE: ΕΠΙΣΤΡΟΦΗ", // 333
+    "Ρυθμίσεις συσκευής", // 334
+    "ΣΥΣΚΕΥΗ", // 335
+    "Ρυθμίσεις οθόνης", // 336
+    "ΟΘΟΝΗ", // 337
+    "Αντιστροφή ρότορα", // 338
+    "Οπτικός κωδικοποιητής", // 339
+    "Περιστροφή 180°", // 340
+    "Αντιστροφή χρωμάτων", // 341
+    "Αναλογικός μετρητής", // 342
+    "Εργοστασιακή επαναφορά", // 343
+    "Όχι", // 344
+    "Ναι", // 345
+    "Έναρξη βαθμονόμησης;", // 346
+    "Διαγραφή ρυθμίσεων\nκαι σταθμών μνήμης;", // 347
+    "Αφήστε όλα\nτα χειριστήρια", // 348
+    "Πλήρης κλίμακα", // 349
+    "ARS display", // 350
+    "Ενεργό + μορς", // 351
+    "Λήψη προγράμματος EiBi", // 352
+    "Λήψη", // 353
+    "Η λήψη απέτυχε", // 354
+    "PI squelch", // 355
+    "Εναλλαγή EON TA", // 356
+    "Σταθερό", // 357
+    "Σάρωση φάσματος", "Ελεύθερη", // 358-359
+    "Επεξεργασία θέματος", "Αποθήκευση", "Επαναφορά", "Βάση", "Δημιουργία", "Επεξεργασία", "Διαγραφή", "Γενικά", "Συχνότητα", "Σήμα", "Ενδείξεις", "Πρωτεύον", "Δευτερεύον", "Πλαίσιο", "Ανενεργό", "Φόντο", "Ενεργό", "Υψηλό", "Χαμηλό", "Απώλεια", "Παλέτα", "Απόρριψη", "Κενό", "Όνομα", // 360-383
+    "μέθοδος", "λίστες", // 384-385
+    "Παιχνίδια" // 386
   },
 
   { "Română", // Romanian
@@ -1564,7 +1869,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Eroare! Fără semnal RDS", // 42
     "Lipsă zgomot FM", // 43
     "Lipsă zgomot AM", // 44
-    "Beep la capătul benzii", // 45
+    "Feedback audio", // 45
     "Regiune", // 46
     "Europa", // 47
     "USA", // 48
@@ -1688,14 +1993,14 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Identificare", // 166
     "Cumpără", // 167
     "Preiau date", // 168
-    "Pași MW impliciți", // 169
+    "Pași LW/MW impliciți", // 169
     "Tangerine", // 170
     "Ocean", // 171
     "Indigo", // 172
     "Opțiuni Baterie", // 173
     "Arată tensiunea", // 174
     "Arată procente", // 175
-    "Porțiune RT", // 176
+    "Afișează RT brut", // 176
     "Setări de bază", // 177
     "Setări Audio", // 178
     "Setări ecran", // 179
@@ -1742,7 +2047,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "PI corect", // 220
     "Semnal", // 221
     "Audio oprit\ncând scanează", // 222
-    "AIR", // 223
+    "VHF", // 223
     "Apasă 5sec. butonul bandă", // 224
     "Oprit", // 225
     "Ecran oprit", // 226
@@ -1819,7 +2124,68 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Auto DST pe ora NTP", // 297
     "Setează offsetul pentru ora NTP", // 298
     "Jurnalul conține peste 130 de intrări, pe care vizualizatorul nu le poate procesa. Te rog descarcă fișierul CSV pentru a le procesa.", // 299
-    "Canada" // 300
+    "Canada", // 300
+    "Conectați acest dispozitiv la o rețea WiFi pentru a activa funcțiile la distanță.", // 301
+    "Configurare WiFi", // 302
+    "Rețea ascunsă", // 303
+    "Numele rețelei WiFi", // 304
+    "Introduceți SSID sau selectați o rețea", // 305
+    "Parolă", // 306
+    "Introduceți parola", // 307
+    "Salvează și conectează", // 308
+    "Scanează din nou", // 309
+    "Conectare la", // 310
+    "Conectat la", // 311
+    "Puteți închide această pagină.", // 312
+    "Nu s-a putut conecta la", // 313
+    "Apăsați aici pentru a încerca din nou", // 314
+    "Opțiuni", // 315
+    "Selectați WiFi", // 316
+    "Nu s-au găsit rețele. Reîmprospătați pentru a scana din nou.", // 317
+    "Date salvate", // 318
+    "Setați parola XDRGTK (max. 8 caractere)", // 319
+    "Setați ID utilizator rabbitears.info", // 320
+    "Setați parola rabbitears.info", // 321
+    "ID", // 322
+    "DHCP", // 323
+    "IP address", // 324
+    "Subnet mask", // 325
+    "Gateway", // 326
+    "Acordare directă", // 327
+    "Battery almost empty", // 328
+    "PRESS ANY BUTTON TO CLOSE", // 329
+    "Setări de intrare", // 330
+    "Tastatură frecv.", // 331
+    "INTRARE", // 332
+    "MODE: ÎNAPOI", // 333
+    "Setări dispozitiv", // 334
+    "DISPOZITIV", // 335
+    "Setări ecran", // 336
+    "ECRAN", // 337
+    "Inversare encoder", // 338
+    "Encoder optic", // 339
+    "Rotire ecran 180°", // 340
+    "Inversare culori", // 341
+    "Indicator analogic", // 342
+    "Resetare din fabrică", // 343
+    "Nu", // 344
+    "Da", // 345
+    "Începeți calibrarea?", // 346
+    "Ștergeți setările\nși posturile memorate?", // 347
+    "Eliberați toate\ncomenzile", // 348
+    "Scală completă", // 349
+    "ARS display", // 350
+    "Pornit + morse", // 351
+    "Descarcă programul EiBi", // 352
+    "Descărcare", // 353
+    "Descărcare eșuată", // 354
+    "Squelch PI", // 355
+    "Comutare EON TA", // 356
+    "Fix", // 357
+    "Scanare spectru", "Liber", // 358-359
+    "Editor de teme", "Salvare", "Resetare", "Bază", "Nou", "Editare", "Ștergere", "General", "Frecvență", "Semnal", "Indicatori", "Principal", "Secundar", "Cadru", "Inactiv", "Fundal", "Activ", "Ridicat", "Scăzut", "Pierdere", "Paletă", "Renunță", "Liber", "Nume", // 360-383
+    "metoda", "liste", // 384-385
+    "Jocuri" // 386
   },
 
   { "Deutsch", // German
@@ -1867,7 +2233,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Fehler! Kein RDS-Signal", // 42
     "Sanfte\nStummschaltung UKW", // 43
     "Sanfte\nStummschaltung AM", // 44
-    "Piepston am Bandende", // 45
+    "Tonsignale", // 45
     "Region", // 46
     "Europa", // 47
     "USA", // 48
@@ -1991,14 +2357,14 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Musik-ID", // 166
     "Bezugsquelle", // 167
     "Empfange Daten", // 168
-    "MW\nStandardschrittweite", // 169
+    "LW/MW\nStandardschrittweite", // 169
     "Tangerine", // 170
     "Ocean", // 171
     "Indigo", // 172
     "Akkuoptionen", // 173
     "Spannung anzeigen", // 174
     "Prozente anzeigen", // 175
-    "RT puffern", // 176
+    "Zeige RT mit\nSteuerzeichen", // 176
     "Haupteinstellungen", // 177
     "Audioeinstellungen", // 178
     "Anzeigeeinstellungen", // 179
@@ -2045,7 +2411,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Korrekter PI-Code", // 220
     "Signal", // 221
     "Stumm beim Scannen", // 222
-    "AIR", // 223
+    "VHF", // 223
     "BAND-Knopf\n5 Sek. drücken", // 224
     "Ausschalten", // 225
     "Bildschirmschoner", // 226
@@ -2122,7 +2488,68 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Auto-Sommerzeit\nüber NTP", // 297
     "NTP-Zeitversatz\neinstellen", // 298
     "Das Logbuch enthält mehr als 130 Einträge, was das Anzeigeprogramm nicht verarbeiten kann. Bitte lade die CSV-Datei zum Verarbeiten herunter.", // 299
-    "Kanada" // 300
+    "Kanada", // 300
+    "Verbinden Sie dieses Gerät mit einem WiFi-Netzwerk, um Fernfunktionen zu aktivieren.", // 301
+    "WiFi konfigurieren", // 302
+    "Verstecktes Netzwerk", // 303
+    "WiFi-Netzwerkname", // 304
+    "SSID eingeben oder Netzwerk oben wählen", // 305
+    "Passwort", // 306
+    "Passwort eingeben", // 307
+    "Speichern und verbinden", // 308
+    "Erneut scannen", // 309
+    "Verbinde mit", // 310
+    "Verbunden mit", // 311
+    "Sie können diese Seite jetzt schließen.", // 312
+    "Verbindung fehlgeschlagen mit", // 313
+    "Hier klicken, um es erneut zu versuchen", // 314
+    "Optionen", // 315
+    "WiFi auswählen", // 316
+    "Keine Netzwerke gefunden. Aktualisieren zum erneuten Scannen.", // 317
+    "Zugangsdaten gespeichert", // 318
+    "XDRGTK-Passwort festlegen (max. 8 Zeichen)", // 319
+    "rabbitears.info Benutzer-ID festlegen", // 320
+    "rabbitears.info Passwort festlegen", // 321
+    "ID", // 322
+    "DHCP", // 323
+    "IP-Adresse", // 324
+    "Subnetzmaske", // 325
+    "Gateway", // 326
+    "Direkte Abstimmung", // 327
+    "Der Akku ist fast leer", // 328
+    "DRÜCKE EINEN KNOPF ZUM SCHLIESSEN", // 329
+    "Eingabeeinstellungen", // 330
+    "Frequenztastatur", // 331
+    "EINGABE", // 332
+    "MODE: ZURÜCK", // 333
+    "Geräteeinstellungen", // 334
+    "GERÄT", // 335
+    "Bildschirmeinstellungen", // 336
+    "BILDSCHIRM", // 337
+    "Drehrichtung umkehren", // 338
+    "Optischer Encoder", // 339
+    "Anzeige um 180° drehen", // 340
+    "Farben umkehren", // 341
+    "Analoges Messgerät", // 342
+    "Werkseinstellungen", // 343
+    "Nein", // 344
+    "Ja", // 345
+    "Kalibrierung starten?", // 346
+    "Einstellungen und\nSenderspeicher löschen?", // 347
+    "Alle Bedienelemente\nloslassen", // 348
+    "Vollausschlag", // 349
+    "ARS Display", // 350
+    "Ein + Morse", // 351
+    "EiBi-Sendeplan laden", // 352
+    "Herunterladen", // 353
+    "Download fehlgeschlagen", // 354
+    "PI-Rauschsperre", // 355
+    "EON TA-Umschaltung", // 356
+    "Fest", // 357
+    "Spektrum scannen", "Frei", // 358-359
+    "Design bearbeiten", "Speichern", "Zurücksetzen", "Basis", "Neu", "Bearbeiten", "Löschen", "Allgemein", "Frequenz", "Signal", "Anzeigen", "Primär", "Sekundär", "Rahmen", "Inaktiv", "Hintergrund", "Aktiv", "Hoch", "Niedrig", "Ausfall", "Palette", "Verwerfen", "Leer", "Name", // 360-383
+    "Methode", "Listen", // 384-385
+    "Spiele" // 386
   },
 
   { "Čeština", // Czech
@@ -2170,7 +2597,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Chyba! Bez RDS!", // 42
     "Softmute FM", // 43
     "Softmute AM", // 44
-    "Pípnout na konci pásma", // 45
+    "Zvukové signály", // 45
     "Region", // 46
     "Evropa", // 47
     "USA", // 48
@@ -2294,14 +2721,14 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Identifikátor", // 166
     "Nákup", // 167
     "Získat data", // 168
-    "Výchozí krok ladění MW", // 169
+    "Výchozí krok ladění LW/MW", // 169
     "Tangerine", // 170
     "Ocean", // 171
     "Indigo", // 172
     "Úroveň nabití baterie", // 173
     "Zobrazit napětí", // 174
     "Zobrazit procenta", // 175
-    "RT buffering", // 176
+    "Zobrazit surový RT", // 176
     "Hlavní nastavení", // 177
     "Nastavení zvuku", // 178
     "Nastavení displeje", // 179
@@ -2348,7 +2775,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Korektní PI", // 220
     "Signál", // 221
     "Ztlumit zvuk\nběhem skenování", // 222
-    "AIR", // 223
+    "VHF", // 223
     "Po 5 sec. stisknutí\ntl. BAND", // 224
     "Vypnout", // 225
     "Vypnout displej", // 226
@@ -2425,7 +2852,68 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Auto DST u NTP času", // 297
     "Nastavte časový posun NTP", // 298
     "Logbook obsahuje více než 130 položek, které prohlížeč nedokáže zpracovat. Pro zpracování všech položek si stáhněte CSV soubor.", // 299
-    "Canada" // 300
+    "Canada", // 300
+    "Připojte toto zařízení k WiFi síti pro povolení vzdálených funkcí.", // 301
+    "Konfigurace WiFi", // 302
+    "Skrytá síť", // 303
+    "Název WiFi sítě", // 304
+    "Zadejte SSID nebo vyberte síť výše", // 305
+    "Heslo", // 306
+    "Zadejte heslo", // 307
+    "Uložit a připojit", // 308
+    "Znovu skenovat", // 309
+    "Připojování k", // 310
+    "Připojeno k", // 311
+    "Nyní můžete tuto stránku zavřít.", // 312
+    "Nelze se připojit k", // 313
+    "Klikněte zde pro opakování pokusu", // 314
+    "Možnosti", // 315
+    "Vyberte WiFi", // 316
+    "Žádné sítě nenalezeny. Obnovte pro opakované skenování.", // 317
+    "Údaje uloženy", // 318
+    "Nastavte heslo XDRGTK (max. 8 znaků)", // 319
+    "Nastavte ID uživatele rabbitears.info", // 320
+    "Nastavte heslo rabbitears.info", // 321
+    "ID", // 322
+    "DHCP", // 323
+    "IP address", // 324
+    "Subnet mask", // 325
+    "Gateway", // 326
+    "Přímé ladění", // 327
+    "Battery almost empty", // 328
+    "PRESS ANY BUTTON TO CLOSE", // 329
+    "Nastavení vstupu", // 330
+    "Číselná klávesnice", // 331
+    "VSTUP", // 332
+    "MODE: ZPĚT", // 333
+    "Nastavení zařízení", // 334
+    "ZAŘÍZENÍ", // 335
+    "Nastavení displeje", // 336
+    "DISPLEJ", // 337
+    "Obrátit směr enkodéru", // 338
+    "Optický enkodér", // 339
+    "Otočit displej o 180°", // 340
+    "Invertovat barvy", // 341
+    "Analogový měřič", // 342
+    "Tovární nastavení", // 343
+    "Ne", // 344
+    "Ano", // 345
+    "Spustit kalibraci?", // 346
+    "Smazat nastavení\na uložené stanice?", // 347
+    "Uvolněte všechny\novládací prvky", // 348
+    "Plná výchylka", // 349
+    "ARS display", // 350
+    "Zap. + morse", // 351
+    "Stáhnout rozvrh EiBi", // 352
+    "Stahování", // 353
+    "Stahování selhalo", // 354
+    "PI squelch", // 355
+    "Přepínání EON TA", // 356
+    "Pevná", // 357
+    "Skenování spektra", "Volné", // 358-359
+    "Editor motivu", "Uložit", "Obnovit", "Základ", "Nové", "Upravit", "Smazat", "Obecné", "Frekvence", "Signál", "Indikátory", "Hlavní", "Vedlejší", "Rám", "Neaktivní", "Pozadí", "Aktivní", "Vysoká", "Nízká", "Výpadek", "Paleta", "Zahodit", "Volné", "Název", // 360-383
+    "metoda", "seznamů", // 384-385
+    "Hry" // 386
   },
 
   { "Magyar", // Hungarian
@@ -2473,7 +2961,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Hiba! Nincs RDS jel", // 42
     "FM halkítás", // 43
     "AM halkítás", // 44
-    "Sípszó a sáv szélén", // 45
+    "Hangjelzések", // 45
     "Régió", // 46
     "Európa", // 47
     "USA", // 48
@@ -2597,14 +3085,14 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Azonosító", // 166
     "Vásárlás", // 167
     "Adatok lekérése", // 168
-    "MW alap. lépésköz", // 169
+    "LW/MW alap. lépésköz", // 169
     "Tangerin", // 170
     "Óceán", // 171
     "Indigó", // 172
     "Akkumulátor jelzése", // 173
     "Feszültség mutatása", // 174
     "Százalék mutatása", // 175
-    "RT pufferelés", // 176
+    "Nyers RT mutatása", // 176
     "Fő beállítások", // 177
     "Audió beállítások", // 178
     "Kijelző beállítások", // 179
@@ -2651,7 +3139,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Jó PI esetén", // 220
     "Jel esetén", // 221
     "Hang némítása\nkeresés közben", // 222
-    "AIR", // 223
+    "VHF", // 223
     "5 mp. sávgombnyomás", // 224
     "Kikapcsolás", // 225
     "Képernyőnémítás", // 226
@@ -2728,7 +3216,68 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Auto nyári idő(DST)\nNTP idő szerint", // 297
     "NTP időeltolás beállítása", // 298
     "A napló több mint 130 bejegyzést tartalmaz, amelyeket a megtekintő nem tud feldolgozni. Kérlek, töltsd le a CSV fájlt a megtekintéshez.", // 299
-    "Kanada" // 300
+    "Kanada", // 300
+    "Csatlakoztassa ezt az eszközt egy WiFi hálózathoz a távoli funkciók engedélyezéséhez.", // 301
+    "WiFi beállítása", // 302
+    "Rejtett hálózat", // 303
+    "WiFi hálózat neve", // 304
+    "Írja be az SSID-t vagy válasszon hálózatot fent", // 305
+    "Jelszó", // 306
+    "Írja be a jelszót", // 307
+    "Mentés és csatlakozás", // 308
+    "Újraszkennelés", // 309
+    "Csatlakozás a következőhöz", // 310
+    "Csatlakoztatva a következőhöz", // 311
+    "Most már bezárhatja ezt az oldalt.", // 312
+    "Nem sikerült csatlakozni a következőhöz", // 313
+    "Kattintson ide az újrapróbálkozáshoz", // 314
+    "Beállítások", // 315
+    "WiFi kiválasztása", // 316
+    "Nem található hálózat. Frissítse az újraszkenneléshez.", // 317
+    "Adatok mentve", // 318
+    "Állítsa be az XDRGTK jelszót (max. 8 karakter)", // 319
+    "Állítsa be a rabbitears.info felhasználói azonosítót", // 320
+    "Állítsa be a rabbitears.info jelszót", // 321
+    "ID", // 322
+    "DHCP", // 323
+    "IP address", // 324
+    "Subnet mask", // 325
+    "Gateway", // 326
+    "Közvetlen hangolás", // 327
+    "Battery almost empty", // 328
+    "PRESS ANY BUTTON TO CLOSE", // 329
+    "Beviteli beállítások", // 330
+    "Frekv. billentyűzet", // 331
+    "BEVITEL", // 332
+    "MODE: VISSZA", // 333
+    "Eszközbeállítások", // 334
+    "ESZKÖZ", // 335
+    "Kijelzőbeállítások", // 336
+    "KIJELZŐ", // 337
+    "Forgásirány váltása", // 338
+    "Optikai enkóder", // 339
+    "Kijelző forgatása 180°", // 340
+    "Színek invertálása", // 341
+    "Analóg műszer", // 342
+    "Gyári visszaállítás", // 343
+    "Nem", // 344
+    "Igen", // 345
+    "Kalibrálás indítása?", // 346
+    "Beállítások és tárolt\nállomások törlése?", // 347
+    "Engedjen el minden\nkezelőszervet", // 348
+    "Végkitérés", // 349
+    "ARS display", // 350
+    "Be + morze", // 351
+    "EiBi menetrend letöltése", // 352
+    "Letöltés", // 353
+    "Letöltés sikertelen", // 354
+    "PI zajzár", // 355
+    "EON TA átkapcsolás", // 356
+    "Rögzített", // 357
+    "Spektrum pásztázása", "Szabad", // 358-359
+    "Témaszerkesztő", "Mentés", "Visszaállít", "Alap", "Új", "Szerkesztés", "Törlés", "Általános", "Frekvencia", "Jel", "Kijelzők", "Elsődleges", "Másodlagos", "Keret", "Inaktív", "Háttér", "Aktív", "Magas", "Alacsony", "Kimaradás", "Paletta", "Elvetés", "Üres", "Név", // 360-383
+    "módszer", "lista", // 384-385
+    "Játékok" // 386
   },
 
   { "Français", // French
@@ -2776,7 +3325,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Erreur ! Pas de signal RDS", // 42
     "Sourdine douce FM", // 43
     "Sourdine douce AM", // 44
-    "Bip à la limite\nde bande", // 45
+    "Signaux sonores", // 45
     "Région", // 46
     "Europe", // 47
     "États-Unis", // 48
@@ -2900,14 +3449,14 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Identifiant", // 166
     "Acheter", // 167
     "Obtenir des données", // 168
-    "Valeur de pas AM\npar défaut", // 169
+    "Valeur de pas LW/MW\npar défaut", // 169
     "Mandarine", // 170
     "Océan", // 171
     "Indigo", // 172
     "Options de batterie", // 173
     "Montrer la tension", // 174
     "Montrer le pourcentage", // 175
-    "Mise en mémoire tampon RT", // 176
+    "Afficher RT brut", // 176
     "Paramètres principaux", // 177
     "Paramètres audio", // 178
     "Paramètres d'affichage", // 179
@@ -2954,7 +3503,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Code PI correct", // 220
     "Signal", // 221
     "Mettre l'audio en\nsourdine lors du scan", // 222
-    "AIR", // 223
+    "VHF", // 223
     "Appui de 5 sec.\nsur BAND", // 224
     "Éteindre l'appareil", // 225
     "Éteindre l'écran", // 226
@@ -3013,8 +3562,8 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Plage", // 279
     "Complet", // 280
     "Temps d'attente\nuniquement sur le signal", // 281
-    "Appuyez sur le coin\nindiqué pour ", // 282
-    "calibrer l'écran tactile", // 283
+    "Appuyez sur le coin\nindiqué", // 282
+    "Pour calibrer l'écran tactile", // 283
     "Pressez BW pour\narrêter le scanner DX", // 284
     "Sélectionner la bande passante", // 285
     "Votre journal de bord", // 286
@@ -3031,7 +3580,68 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "DST automatique\nsur l'heure NTP", // 297
     "Décalage horaire NTP", // 298
     "Le journal de bord contient plus de 130 entrées que la liste ne peut pas afficher. Veuillez télécharger le fichier CSV.", // 299
-    "Canada" // 300
+    "Canada", // 300
+    "Connectez cet appareil à un réseau WiFi pour activer les fonctions à distance.", // 301
+    "Configurer le WiFi", // 302
+    "Réseau caché", // 303
+    "Nom du réseau WiFi", // 304
+    "Entrez le SSID ou sélectionnez un réseau", // 305
+    "Mot de passe", // 306
+    "Entrez le mot de passe", // 307
+    "Enregistrer et connecter", // 308
+    "Scanner à nouveau", // 309
+    "Connexion à", // 310
+    "Connecté à", // 311
+    "Vous pouvez maintenant fermer cette page.", // 312
+    "Impossible de se connecter à", // 313
+    "Cliquez ici pour réessayer", // 314
+    "Options", // 315
+    "Sélectionner le WiFi", // 316
+    "Aucun réseau trouvé. Actualisez pour scanner à nouveau.", // 317
+    "Identifiants enregistrés", // 318
+    "Définir le mot de passe XDRGTK (max. 8 caractères)", // 319
+    "Définir ID utilisateur rabbitears.info", // 320
+    "Définir le mot de passe rabbitears.info", // 321
+    "ID", // 322
+    "DHCP", // 323
+    "IP address", // 324
+    "Subnet mask", // 325
+    "Gateway", // 326
+    "Accord direct", // 327
+    "Battery almost empty", // 328
+    "PRESS ANY BUTTON TO CLOSE", // 329
+    "Réglages de saisie", // 330
+    "Clavier fréquence", // 331
+    "SAISIE", // 332
+    "MODE: RETOUR", // 333
+    "Réglages appareil", // 334
+    "APPAREIL", // 335
+    "Réglages écran", // 336
+    "ÉCRAN", // 337
+    "Inverser le sens", // 338
+    "Encodeur optique", // 339
+    "Tourner écran à 180°", // 340
+    "Inverser les couleurs", // 341
+    "Indicateur analogique", // 342
+    "Réglages usine", // 343
+    "Non", // 344
+    "Oui", // 345
+    "Lancer le calibrage ?", // 346
+    "Effacer réglages\net stations mémorisées ?", // 347
+    "Relâchez toutes\nles commandes", // 348
+    "Pleine échelle", // 349
+    "ARS display", // 350
+    "Allumé + morse", // 351
+    "Télécharger la grille EiBi", // 352
+    "Téléchargement", // 353
+    "Échec du téléchargement", // 354
+    "Squelch PI", // 355
+    "Commutation EON TA", // 356
+    "Fixe", // 357
+    "Balayage du spectre", "Libre", // 358-359
+    "Éditeur de thème", "Enregistrer", "Réinitialiser", "Base", "Créer", "Modifier", "Supprimer", "Général", "Fréquence", "Signal", "Indicateurs", "Principal", "Secondaire", "Cadre", "Inactif", "Fond", "Actif", "Haut", "Bas", "Perte", "Palette", "Annuler", "Vide", "Nom", // 360-383
+    "méthode", "listes", // 384-385
+    "Jeux" // 386
   },
 
   { "Български", // Bulgarian
@@ -3079,7 +3689,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Няма RDS сигнал", // 42
     "Меко мютиране FM", // 43
     "Меко мютиране AM", // 44
-    "Сигнал при граница\nна лента", // 45
+    "Звукови сигнали", // 45
     "Регион", // 46
     "Европа", // 47
     "USA", // 48
@@ -3203,14 +3813,14 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Идентификатор", // 166
     "Покупка", // 167
     "Получаване на данни", // 168
-    "Стъпка за AM", // 169
+    "Стъпка за LW/MW", // 169
     "Мандарина", // 170
     "Океан", // 171
     "Индиго", // 172
     "Напрежение", // 173
     "Процент", // 174
     "Показване на процент", // 175
-    "Буфериране на RT", // 176
+    "Покажи суров RT", // 176
     "Основни настройки", // 177
     "Аудио настройки", // 178
     "Настройки на дисплея", // 179
@@ -3257,7 +3867,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Коригиране на PI", // 220
     "Сигнал", // 221
     "Заглушаване на\nзвука при сканиране", // 222
-    "Въздушен", // 223
+    "VHF", // 223
     "5 сек. натискане\nна band бутон", // 224
     "Изключване на\nзахранването", // 225
     "Изключване на екрана", // 226
@@ -3334,7 +3944,68 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Автоматично лятно\nвреме по NTP", // 297
     "Отместване на NTP", // 298
     "Дневникът съдържа над 130 записа, които не могат да бъдат обработени. Моля, изтеглете CSV файла за обработка.", // 299
-    "Канада" // 300
+    "Канада", // 300
+    "Свържете това устройство към WiFi мрежа за отдалечени функции.", // 301
+    "Настройка на WiFi", // 302
+    "Скрита мрежа", // 303
+    "Име на WiFi мрежа", // 304
+    "Въведете SSID или изберете мрежа", // 305
+    "Парола", // 306
+    "Въведете парола", // 307
+    "Запази и свържи", // 308
+    "Сканиране отново", // 309
+    "Свързване към", // 310
+    "Свързан към", // 311
+    "Можете да затворите тази страница.", // 312
+    "Не може да се свърже към", // 313
+    "Натиснете тук за нов опит", // 314
+    "Опции", // 315
+    "Изберете WiFi", // 316
+    "Не са намерени мрежи. Опреснете за сканиране.", // 317
+    "Данните са запазени", // 318
+    "Задайте парола за XDRGTK (макс. 8 знака)", // 319
+    "Задайте ID на потребител rabbitears.info", // 320
+    "Задайте парола за rabbitears.info", // 321
+    "ID", // 322
+    "DHCP", // 323
+    "IP address", // 324
+    "Subnet mask", // 325
+    "Gateway", // 326
+    "Директно настройване", // 327
+    "Battery almost empty", // 328
+    "PRESS ANY BUTTON TO CLOSE", // 329
+    "Настройки за вход", // 330
+    "Цифрова клавиатура", // 331
+    "ВХОД", // 332
+    "MODE: НАЗАД", // 333
+    "Настройки на уреда", // 334
+    "УРЕД", // 335
+    "Настройки на екрана", // 336
+    "ЕКРАН", // 337
+    "Обръщане на енкодера", // 338
+    "Оптичен енкодер", // 339
+    "Завъртане на 180°", // 340
+    "Обръщане на цветовете", // 341
+    "Аналогов уред", // 342
+    "Фабрични настройки", // 343
+    "Не", // 344
+    "Да", // 345
+    "Начало на калибриране?", // 346
+    "Нулиране на\nнастройки и станции?", // 347
+    "Отпуснете всички\nбутони", // 348
+    "Пълно отклонение", // 349
+    "ARS display", // 350
+    "Включв. + морз", // 351
+    "Изтегли график EiBi", // 352
+    "Изтегляне", // 353
+    "Неуспешно изтегляне", // 354
+    "PI сквич", // 355
+    "EON TA превключване", // 356
+    "Фиксирано", // 357
+    "Сканиране на спектъра", "Свободно", // 358-359
+    "Редактор на тема", "Запази", "Нулирай", "Основа", "Нов", "Промяна", "Изтриване", "Общи", "Честота", "Сигнал", "Индикатори", "Основен", "Вторичен", "Рамка", "Неактивно", "Фон", "Активно", "Високо", "Ниско", "Загуба", "Палитра", "Отказ", "Празно", "Име", // 360-383
+    "метод", "списъка", // 384-385
+    "Игри" // 386
   },
 
   { "Русский", // Russian
@@ -3377,12 +4048,12 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "FM AGC", // 37
     "Уровень ошибок RDS", // 38
     "Язык меню", // 39
-    "Язык меню: ", // 40
+    "Язык меню", // 40
     "PI locked CT sync", // 41
     "Ошибка! Нет RDS!", // 42
     "FM Soft Mute", // 43
     "AM Soft Mute", // 44
-    "Край диапазона (звук): ", // 45
+    "Звуковые сигналы", // 45
     "Регион", // 46
     "Европа", // 47
     "USA", // 48
@@ -3444,7 +4115,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "КВ", // 104
     "FM", // 105
     "УКВ", // 106
-    "Настройка при погашенном экране: ", // 107
+    "Настройка при погашенном экране", // 107
     "Выбор модели", // 108
     "Стандартный", // 109
     "Портативный", // 110
@@ -3506,14 +4177,14 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Идентификатор", // 166
     "Покупка", // 167
     "Получить данные", // 168
-    "Шаг по умолчанию на СВ", // 169
+    "Шаг по умолчанию на ДВ/СВ", // 169
     "Tangerine", // 170
     "Ocean", // 171
     "Indigo", // 172
     "Индикатор батареи", // 173
     "Вольтаж", // 174
     "Процент заряда", // 175
-    "Буфер RT", // 176
+    "Показать сырой RT", // 176
     "Основные настройки", // 177
     "Звуковые настройки", // 178
     "Настройки отображения", // 179
@@ -3560,7 +4231,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "При корректном PI", // 220
     "При наличии сигнала", // 221
     "Отключать аудио\nпри сканировании", // 222
-    "Эфир", // 223
+    "VHF", // 223
     "5 сек. нажатие Band", // 224
     "Отключить тюнер", // 225
     "Отключить экран", // 226
@@ -3637,121 +4308,182 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Автоматическое летнее время по NTP", // 297
     "Смещение времени NTP", // 298
     "В логе более 130 записей, которые программа просмотра не может обработать. Загрузите файл CSV для его обработки.", // 299
-    "Канада" // 300
+    "Канада", // 300
+    "Подключите это устройство к сети WiFi для включения удалённых функций.", // 301
+    "Настройка WiFi", // 302
+    "Скрытая сеть", // 303
+    "Имя сети WiFi", // 304
+    "Введите SSID или выберите сеть выше", // 305
+    "Пароль", // 306
+    "Введите пароль", // 307
+    "Сохранить и подключить", // 308
+    "Сканировать снова", // 309
+    "Подключение к", // 310
+    "Подключено к", // 311
+    "Теперь вы можете закрыть эту страницу.", // 312
+    "Не удалось подключиться к", // 313
+    "Нажмите здесь, чтобы попробовать снова", // 314
+    "Настройки", // 315
+    "Выбор WiFi", // 316
+    "Сети не найдены. Обновите для повторного сканирования.", // 317
+    "Данные сохранены", // 318
+    "Установите пароль XDRGTK (макс. 8 символов)", // 319
+    "Установите ID пользователя rabbitears.info", // 320
+    "Установите пароль rabbitears.info", // 321
+    "ID", // 322
+    "DHCP", // 323
+    "IP address", // 324
+    "Subnet mask", // 325
+    "Gateway", // 326
+    "Прямая настройка", // 327
+    "Battery almost empty", // 328
+    "PRESS ANY BUTTON TO CLOSE", // 329
+    "Настройки ввода", // 330
+    "Цифровая клавиатура", // 331
+    "ВВОД", // 332
+    "MODE: НАЗАД", // 333
+    "Настройки устройства", // 334
+    "УСТРОЙСТВО", // 335
+    "Настройки экрана", // 336
+    "ЭКРАН", // 337
+    "Обратное вращение", // 338
+    "Оптический энкодер", // 339
+    "Поворот экрана на 180°", // 340
+    "Инверсия цветов", // 341
+    "Аналоговый индикатор", // 342
+    "Заводской сброс", // 343
+    "Нет", // 344
+    "Да", // 345
+    "Начать калибровку?", // 346
+    "Удалить настройки\nи сохранённые станции?", // 347
+    "Отпустите все\nорганы управления", // 348
+    "Полная шкала", // 349
+    "ARS display", // 350
+    "Вкл. + морзе", // 351
+    "Загрузить расписание EiBi", // 352
+    "Загрузка", // 353
+    "Ошибка загрузки", // 354
+    "PI шумодав", // 355
+    "Переключение EON TA", // 356
+    "Фикс.", // 357
+    "Обзор спектра", "Свободно", // 358-359
+    "Редактор темы", "Сохранить", "Сброс", "Основа", "Создать", "Изменить", "Удалить", "Общие", "Частота", "Сигнал", "Индикаторы", "Основной", "Вторичный", "Рамка", "Неактивный", "Фон", "Активный", "Высокий", "Низкий", "Потеря", "Палитра", "Отменить", "Пусто", "Имя", // 360-383
+    "метод", "списков", // 384-385
+    "Игры" // 386
   },
 
   { "Українська", // Ukranian
-    "Змінено напрямок\nобертання", // 1
+    "Змінено напрямок обертання", // 1
     "Відпустіть кнопку", // 2
     "Екран перевернуто", // 3
-    "Калібрувати аналоговий метр", // 4
+    "Налагодження аналогового індикатора", // 4
     "Режим USB", // 5
-    "Енкодер на оптичний", // 6
-    "Енкодер на стандартний", // 7
-    "FM/AM-приймач", // 8
+    "Енкодер переведено\nв оптичний режим", // 6
+    "Енкодер переведено\nв стандартний режим", // 7
+    "Радіоприймач", // 8
     "Тюнер: !Відсутній!", // 9
     "Гучність", // 10
     "Конвертер", // 11
     "Нижня межа діапазону", // 12
     "Верхня межа діапазону", // 13
-    "Зміщення рівня FM RF", // 14
+    "Зсув РЧ рівня FM", // 14
     "Поріг стерео", // 15
-    "Відсікання високих\nчастот", // 16
+    "Відсікання високих частот", // 16
     "Поріг високих частот", // 17
-    "Поріг низького рівня", // 18
+    "Поріг низьких частот", // 18
     "Яскравість", // 19
-    "Встановити гучність", // 20
-    "Зміщення конвертера", // 21
+    "Підсилення гучності", // 20
+    "Зсув перетворювача", // 21
     "Нижня межа діапазону", // 22
     "Верхня межа діапазону", // 23
     "Зміщення рівня", // 24
-    "Поріг стерео\nрозділення", // 25
+    "Поріг розділення стерео", // 25
     "Частота відсікання", // 26
-    "Поріг відсікання", // 27
-    "Поріг низького рівня", // 28
-    "Яскравість дисплея", // 29
-    "Викл.", // 30
-    "У", // 31
-    "НАТ. MODE ДЛЯ ЗБЕР. Й ВИХ.", // 32
-    "НАСТИСНІТЬ BAND ДЛЯ ЗАКРИТТЯ", // 33
-    "СКАНУВАННЯ...", // 34
+    "Межа високих частот", // 27
+    "Межа низьких частот", // 28
+    "Яскравість", // 29
+    "Вимк.", // 30
+    "Увімк.", // 31
+    "Тисни MODE, щоб зберегти й вийти", // 32
+    "Тисни BAND, щоб закрити", // 33
+    "Пошук...", // 34
     "Тюнер не виявлено", // 35
-    "Підсилення AM-антени", // 36
-    "FM AGC", // 37
+    "Атенюатор СХ-антени", // 36
+    "FM АРП", // 37
     "Показувати\nпомилки RDS", // 38
     "Мова", // 39
     "Виберіть мову", // 40
-    "Синхронізація\nPI-CT", // 41
-    "Помилка! Немає\nсигналу RDS", // 42
+    "PI заблок.\nузгодження CT", // 41
+    "Помилка! Відсутній\nсигнал RDS", // 42
     "Приглушення FM", // 43
-    "Приглушення AM", // 44
-    "Звуковий сигнал межі", // 45
+    "Приглушення СХ", // 44
+    "Звукові сигнали", // 45
     "Регіон", // 46
     "Європа", // 47
-    "USA", // 48
-    "Показувати підкреслення\nв RDS", // 49
-    "Лише PS", // 50
-    "Wi-Fi активний", // 51
+    "США", // 48
+    "Показувати\nпідкреслення в RDS", // 49
+    "Лише в PS", // 50
+    "Wi-Fi ввімкнено", // 51
     "Налаштувати Wi-Fi", // 52
-    "Підключитися до", // 53
+    "Підключитися до:", // 53
     "для налаштування Wi-Fi", // 54
     "Підключення до Wi-Fi...", // 55
-    "НЕ ВДАЛОСЯ!", // 56
-    "ПІДКЛЮЧЕНО!", // 57
-    "IP клієнта\nStationlist", // 58
-    "Показувати довжину хвилі SW", // 59
+    "Невдача!", // 56
+    "Підключено!", // 57
+    "IP клієнта Stationlist", // 58
+    "Показувати довжину\nхвилі КХ", // 59
     "Фільтр RDS", // 60
-    "Показувати\nпомилки PI", // 61
-    "Використ. шумозаглуш.", // 62
-    "Метр модуляції", // 63
-    "Подавлення шуму AM", // 64
+    "Показувати помилки PI", // 61
+    "Використовувати затихання", // 62
+    "Аудіометр", // 63
+    "Подавлення шуму СХ", // 64
     "Подавлення шуму FM", // 65
-    "Завантаж. параметри\nза зам.", // 66
+    "Завантажені типові налаштування", // 66
     "Аудіовихід", // 67
     "Дозволити налаштування\nбез вимкнення екрану", // 68
     "Інвертувати кольори", // 69
-    "Про програмне\nзабезпечення", // 70
+    "Версія ПЗ", // 70
     "Основний код:", // 71
     "Учасники:", // 72
     "Невідомо", // 73
-    "Налаштування екрану", // 74
+    "Налаштування заставки", // 74
     "Автовимкнення", // 75
     "Екран вимкнено", // 76
     "Тема", // 77
-    "Скін", // 78
+    "Обгортка", // 78
     "Виявлені програми", // 79
     "хв.", // 80
     "Динамічна\nшвидкість SPI", // 81
     "Чутливість сканування", // 82
     "НІЧОГО", // 83
-    "Версія програмного\nзабезпечення", // 84
+    "Версія ПЗ", // 84
     "Шрифт частоти", // 85
     "Авто.", // 86
     "AF недоступний", // 87
     "EON недоступний", // 88
     "RT+ недоступний", // 89
-    "Крок FM\nза замовчуванням", // 90
-    "Екран вимкнено через", // 91
+    "Крок FM за\nзамовчуванням", // 90
+    "Вимкнення екрану через", // 91
     "с", // 92
     "Режим годинника", // 93
     "Яскравість 1%", // 94
     "Яскравість 25%", // 95
     "Яскравість 50%", // 96
-    "Зміщення рівня AM RF", // 97
+    "Зміщення РЧ рівня СХ", // 97
     "Одиниця вимірювання\nсигналу", // 98
     "Використовувати AF", // 99
     "Вибрати FM-діапазон", // 100
-    "Вибрати AM-діапазон", // 101
-    "LW", // 102
-    "MW", // 103
-    "SW", // 104
+    "Вибрати СХ-діапазон", // 101
+    "ДХ", // 102
+    "СХ", // 103
+    "КХ", // 104
     "FM", // 105
     "OIRT", // 106
     "Не вмик. екран\nпід час налаш.", // 107
     "Вибір моделі", // 108
-    "Стандартний", // 109
-    "Портативний", // 110
-    "Портативний\nсенсорний", // 111
+    "Стандартна", // 109
+    "Переносна", // 110
+    "Сенсорна", // 111
     "Назва", // 112
     "Альбом", // 113
     "Трек", // 114
@@ -3808,88 +4540,88 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Зустріч", // 165
     "Ідентифікатор", // 166
     "Покупка", // 167
-    "Отримати дані", // 168
-    "Крок MW за\nзамовчуванням", // 169
-    "Мандариновий", // 170
-    "Океан", // 171
-    "Індиго", // 172
-    "Налаштування\nбатареї", // 173
-    "Показати напругу", // 174
-    "Показати відсоток", // 175
-    "Буферизація RT", // 176
+    "Отримання даних", // 168
+    "Крок ДХ/СХ за\nзамовчуванням", // 169
+    "Помаранчевий", // 170
+    "Хвиля", // 171
+    "Пурпуровий", // 172
+    "Налаштування показу\nакумулятора", // 173
+    "Напруга", // 174
+    "Відсоток", // 175
+    "Показати сирий RT", // 176
     "Основні налаштування", // 177
     "Налаштування аудіо", // 178
-    "Налаштування дисплея", // 179
+    "Налаштування екрану", // 179
     "Налаштування RDS", // 180
     "Налаштування FM", // 181
-    "Налаштування AM", // 182
-    "Підключення\nта годинник", // 183
-    "НАСТИСНІТЬ MODE ДЛЯ ПОВЕРНЕННЯ", // 184
+    "Налаштування СХ", // 182
+    "З'єднання та годинник", // 183
+    "Тисни MODE, щоб повернутися", // 184
     "Детектор CoChannel", // 185
     "Чутливість CoChannel", // 186
     "Поріг CoChannel", // 187
     "Лічильник CoChannel", // 188
-    "ОСНОВНІ", // 189
-    "АУДІО", // 190
-    "ДИСПЛЕЙ", // 191
+    "Загальне", // 189
+    "Звук", // 190
+    "Екран", // 191
     "RDS", // 192
     "FM", // 193
-    "AM", // 194
-    "ПІДКЛЮЧЕННЯ", // 195
-    "DX-РЕЖИМ", // 196
-    "АВТОМАТИЧНА ПАМ'ЯТЬ", // 197
-    "AGC AM", // 198
+    "СХ", // 194
+    "З'єднання", // 195
+    "Режим DX", // 196
+    "Автопам'ять", // 197
+    "СХ АРП", // 198
     "Деемфаза FM", // 199
-    "Малий", // 200
-    "Великий", // 201
+    "Небагато", // 200
+    "Увімк.", // 201
     "Все", // 202
     "Швидкий PS", // 203
     "За замовчуванням", // 204
-    "Вимкнути екран під час\nпідключення XDRGTK", // 205
+    "Вимкнути екран під час\nXDRGTK", // 205
     "Покращення стерео FMSI", // 206
     "Функція доступна лише\nна TEF6687/6689!", // 207
-    "Функція недоступна\nна вибраній темі!", // 208
+    "Функція недоступна\nна даній темі!", // 208
     "Почати сканування\nканалів пам'яті", // 209
     "Зупинити сканування\nканалів пам'яті", // 210
     "Час очікування", // 211
-    "Почати DX-сканування", // 212
+    "Почати DX-пошук", // 212
     "Налаштування FM DX", // 213
-    "Скасувати! Початковий канал\nпозначено як пропущений.", // 214
+    "Скасовано!\nПочатковий канал\nпозначено як пропущений", // 214
     "Автоматичне\nсортування AF", // 215
     "Канали пам'яті", // 216
-    "Виключити", // 217
+    "Крім", // 217
     "Лише", // 218
     "Автоматичне скасування\nсканування", // 219
     "Виправити PI", // 220
     "Сигнал", // 221
     "Вимкнути звук\nпід час сканування", // 222
-    "Ефір", // 223
-    "Тримати BAND 5 секунд", // 224
-    "Вимкнути", // 225
-    "Вимкнути екран", // 226
-    "Вимкнено", // 227
+    "VHF", // 223
+    "Дія, якщо трим.\nBAND 5 секунд", // 224
+    "Вимк. приймача", // 225
+    "Вимк. екрану", // 226
+    "Відключено", // 227
     "Немає", // 228
     "Новини", // 229
-    "Актуальні події", // 230
+    "Поточні події", // 230
     "Інформація", // 231
     "Спорт", // 232
     "Освіта", // 233
     "Драма", // 234
     "Культура", // 235
     "Наука", // 236
-    "Різноманітне", // 237
-    "Поп-музика", // 238
+    "Різне", // 237
+    "Попмузика", // 238
     "Рок-музика", // 239
     "Легка музика", // 240
     "Легка класика", // 241
-    "Класична музика", // 242
+    "Класика", // 242
     "Інша музика", // 243
     "Погода", // 244
     "Фінанси", // 245
     "Дитячі програми", // 246
-    "Соціальні питання", // 247
+    "Соціальні програми", // 247
     "Релігія", // 248
-    "Телефонна лінія", // 249
+    "Телефонні вітання", // 249
     "Подорожі", // 250
     "Дозвілля", // 251
     "Джаз", // 252
@@ -3897,10 +4629,10 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Національна музика", // 254
     "Стара музика", // 255
     "Фольклор", // 256
-    "Документальний", // 257
-    "Тест сигналізації", // 258
-    "ТРИВОГА!!!", // 259
-    "Початковий", // 260
+    "Документалістика", // 257
+    "Випробування тривоги", // 258
+    "Тривога!!!", // 259
+    "За замовчуванням", // 260
     "Завжди", // 261
     "Показати годинник", // 262
     "Показати довгий PS", // 263
@@ -3913,34 +4645,95 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Автопам'ять", // 270
     "Stationlist ID", // 271
     "Знайдено", // 272
-    "Скасувати! Немає\nканалів пам'яті", // 273
-    "Скасувати! Користувач\nнатиснув кнопку", // 274
+    "Скасовано! Немає\nканалів пам'яті", // 273
+    "Скасовано! Користувач\nнатиснув кнопку", // 274
     "Сканування завершено\nбез помилок", // 275
     "Очистити канали\nпам'яті", // 276
     "очищено", // 277
-    "Запобігти подвійному ПІ", // 278
+    "Запобігти подвійному PI", // 278
     "Діапазон", // 279
     "Повний", // 280
-    "Час очікування лише\nсигналу", // 281
+    "Час очікування лише за сигналом", // 281
     "Натисніть виділений кут", // 282
-    "Калібрувати тачскрін", // 283
-    "Тримайте BW, щоб\nзупинити сканер DX", // 284
-    "Вибір пропускної\nздатності", // 285
-    "Твій записний журнал", // 286
-    "Скачати записний журнал", // 287
-    "Записний журнал порожній", // 288
+    "Щоб налаштувати сенсор", // 283
+    "Тримайте BAND, щоб зупинити пошук DX", // 284
+    "Вибір пропускної здатності", // 285
+    "Твій журнал", // 286
+    "Завантажити журнал", // 287
+    "Твій журнал є порожнім", // 288
     "Вниз", // 289
     "Додано до журналу", // 290
     "Помилка оновлення!", // 291
-    "Очистити\nзаписний журнал", // 292
-    "Журнал оч.", // 293
+    "Очистити журнал", // 292
+    "Очищено", // 293
     "Не вдалося очистити", // 294
-    "Записний журнал повний!", // 295
+    "Твій журнал повний!", // 295
     "Автореєстратор", // 296
-    "Автоматичний літній\nчас за часом NTP", // 297
-    "Установити зміщення\nчасу NTP", // 298
-    "Журнал містить понад 130 записів, які програма перегляду не може обробити. Будь ласка, завантажте файл CSV, щоб обробити його.", // 299
-    "Канада" // 300
+    "Автоматичний літній\nчас за NTP", // 297
+    "Встановити зміщення\nчасу NTP", // 298
+    "Журнал містить понад 130 записів, які оглядач не може обробити. Будь ласка, завантажте файл CSV, щоб обробити його.", // 299
+    "Канада", // 300
+    "Підключіть цей пристрій до мережі WiFi для увімкнення віддалених функцій.", // 301
+    "Налаштування WiFi", // 302
+    "Прихована мережа", // 303
+    "Назва мережі WiFi", // 304
+    "Введіть SSID або оберіть мережу вище", // 305
+    "Пароль", // 306
+    "Введіть пароль", // 307
+    "Зберегти і підключити", // 308
+    "Сканувати знову", // 309
+    "Підключення до", // 310
+    "Підключено до", // 311
+    "Тепер ви можете закрити цю сторінку.", // 312
+    "Не вдалося підключитися до", // 313
+    "Натисніть тут, щоб спробувати знову", // 314
+    "Налаштування", // 315
+    "Вибір WiFi", // 316
+    "Мережі не знайдено. Оновіть для повторного сканування.", // 317
+    "Дані збережено", // 318
+    "Встановіть пароль XDRGTK (макс. 8 символів)", // 319
+    "Встановіть ID користувача rabbitears.info", // 320
+    "Встановіть пароль rabbitears.info", // 321
+    "ID", // 322
+    "DHCP", // 323
+    "IP адреса", // 324
+    "Маска підмережі", // 325
+    "Шлюз", // 326
+    "Пряме налаштування", // 327
+    "Батарея майже розряджена", // 328
+    "НАТИСНІТЬ КНОПКУ, ЩОБ ЗАКРИТИ", // 329
+    "Налаштування вводу", // 330
+    "Цифрова клавіатура", // 331
+    "ВВІД", // 332
+    "MODE: НАЗАД", // 333
+    "Налаштування пристрою", // 334
+    "ПРИСТРІЙ", // 335
+    "Налаштування екрана", // 336
+    "ЕКРАН", // 337
+    "Зворотне обертання", // 338
+    "Оптичний енкодер", // 339
+    "Поворот екрана на 180°", // 340
+    "Інверсія кольорів", // 341
+    "Аналоговий індикатор", // 342
+    "Заводське скидання", // 343
+    "Ні", // 344
+    "Так", // 345
+    "Почати калібрування?", // 346
+    "Скинути параметри\nі станції?", // 347
+    "Відпустіть усі\nоргани керування", // 348
+    "Повна шкала", // 349
+    "ARS display", // 350
+    "Увімк. + морзе", // 351
+    "Завантажити розклад EiBi", // 352
+    "Завантаження", // 353
+    "Помилка завантаження", // 354
+    "PI шумозаглушення", // 355
+    "Перемикання EON TA", // 356
+    "Фіксований", // 357
+    "Огляд спектра", "Вільно", // 358-359
+    "Редактор теми", "Зберегти", "Скинути", "Основа", "Створити", "Змінити", "Видалити", "Загальні", "Частота", "Сигнал", "Індикатори", "Основний", "Додатковий", "Рамка", "Неактивний", "Тло", "Активний", "Високий", "Низький", "Втрата", "Палітра", "Відкинути", "Вільно", "Назва", // 360-383
+    "метод", "списків", // 384-385
+    "Ігри" // 386
   },
 
   { "Italiano", // Italian
@@ -3988,7 +4781,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Errore! Nessun segnale RDS", // 42
     "Softmute FM", // 43
     "Softmute AM", // 44
-    "Beeper al limite di banda", // 45
+    "Segnali acustici", // 45
     "Regione", // 46
     "Europa", // 47
     "USA", // 48
@@ -4112,14 +4905,14 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Identificatore", // 166
     "Acquisto", // 167
     "Ottenere dati", // 168
-    "Passo MW predefinito", // 169
+    "Passo LW/MW predefinito", // 169
     "Tangerine", // 170
     "Ocean", // 171
     "Indigo", // 172
     "Opzioni batteria", // 173
     "Mostra tensione", // 174
     "Mostra percentuale", // 175
-    "Buffering RT", // 176
+    "Mostra RT grezzo", // 176
     "Impostazioni principali", // 177
     "Impostazioni audio", // 178
     "Impostazioni display", // 179
@@ -4166,7 +4959,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Correggi PI", // 220
     "Segnale", // 221
     "Disattiva audio\nmentre scansiona", // 222
-    "AEREO", // 223
+    "VHF", // 223
     "Premi per 5 sec. il pulsante di banda", // 224
     "Spegni", // 225
     "Schermo spento", // 226
@@ -4243,7 +5036,68 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Auto DST su tempo NTP", // 297
     "Imposta offset orario NTP", // 298
     "Registro dei log con + di 130 voci, il visualizzatore non può gestirle. Scarica il file CSV per gestirlo.", // 299
-    "Canada" // 300
+    "Canada", // 300
+    "Collega questo dispositivo a una rete WiFi per abilitare le funzioni remote.", // 301
+    "Configura WiFi", // 302
+    "Rete nascosta", // 303
+    "Nome rete WiFi", // 304
+    "Inserisci SSID o seleziona una rete sopra", // 305
+    "Password", // 306
+    "Inserisci password", // 307
+    "Salva e connetti", // 308
+    "Scansiona di nuovo", // 309
+    "Connessione a", // 310
+    "Connesso a", // 311
+    "Ora puoi chiudere questa pagina.", // 312
+    "Impossibile connettersi a", // 313
+    "Clicca qui per riprovare", // 314
+    "Opzioni", // 315
+    "Seleziona WiFi", // 316
+    "Nessuna rete trovata. Aggiorna per scansionare di nuovo.", // 317
+    "Credenziali salvate", // 318
+    "Imposta password XDRGTK (max. 8 caratteri)", // 319
+    "Imposta ID utente rabbitears.info", // 320
+    "Imposta password rabbitears.info", // 321
+    "ID", // 322
+    "DHCP", // 323
+    "IP address", // 324
+    "Subnet mask", // 325
+    "Gateway", // 326
+    "Sintonia diretta", // 327
+    "Battery almost empty", // 328
+    "PRESS ANY BUTTON TO CLOSE", // 329
+    "Impostazioni input", // 330
+    "Tastiera frequenza", // 331
+    "INGRESSO", // 332
+    "MODE: INDIETRO", // 333
+    "Impostazioni dispositivo", // 334
+    "DISPOSITIVO", // 335
+    "Impostazioni schermo", // 336
+    "SCHERMO", // 337
+    "Inverti rotazione", // 338
+    "Encoder ottico", // 339
+    "Ruota schermo di 180°", // 340
+    "Inverti colori", // 341
+    "Indicatore analogico", // 342
+    "Ripristino di fabbrica", // 343
+    "No", // 344
+    "Sì", // 345
+    "Avviare calibrazione?", // 346
+    "Cancellare impostazioni\ne stazioni memorizzate?", // 347
+    "Rilasciare tutti\ni comandi", // 348
+    "Fondo scala", // 349
+    "ARS display", // 350
+    "On + morse", // 351
+    "Scarica palinsesto EiBi", // 352
+    "Download", // 353
+    "Download fallito", // 354
+    "Squelch PI", // 355
+    "Commutazione EON TA", // 356
+    "Fisso", // 357
+    "Scansione spettro", "Libera", // 358-359
+    "Editor tema", "Salva", "Ripristina", "Base", "Crea", "Modifica", "Elimina", "Generale", "Frequenza", "Segnale", "Indicatori", "Principale", "Secondario", "Cornice", "Inattivo", "Sfondo", "Attivo", "Alto", "Basso", "Perdita", "Tavolozza", "Scarta", "Vuoto", "Nome", // 360-383
+    "metodo", "liste", // 384-385
+    "Giochi" // 386
   },
 
   { "Simplified Chinese", // Simplified Chinese
@@ -4291,7 +5145,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "错误! 无RDS信号", // 42
     "FM 软静噪", // 43
     "AM 软静噪", // 44
-    "频率边界提示音", // 45
+    "声音反馈", // 45
     "国家与地区", // 46
     "欧洲", // 47
     "USA", // 48
@@ -4415,14 +5269,14 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Identifier", // 166
     "Purchase", // 167
     "获取数据", // 168
-    "中波默认步进", // 169
+    "长波/中波默认步进", // 169
     "橘红", // 170
     "海蓝", // 171
     "靛青", // 172
     "显示电池", // 173
     "电压值", // 174
     "电池百分比", // 175
-    "RT 缓存", // 176
+    "显示原始RT", // 176
     "主要设置", // 177
     "音频设置", // 178
     "显示设置", // 179
@@ -4469,7 +5323,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "正确的 PI", // 220
     "信号", // 221
     "扫描时静音", // 222
-    "航空", // 223
+    "VHF", // 223
     "按下波段键 5秒", // 224
     "关机", // 225
     "熄屏", // 226
@@ -4546,7 +5400,68 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "联网自动同步本机时间", // 297
     "设置NTP时区", // 298
     "该日志包含超过130个条目，观看者无法处理。请下载CSV文件进行处理。", // 299
-    "加拿大" // 300
+    "加拿大", // 300
+    "将此设备连接到WiFi网络以启用远程功能。", // 301
+    "配置WiFi", // 302
+    "隐藏网络", // 303
+    "WiFi网络名称", // 304
+    "输入SSID或选择上方网络", // 305
+    "密码", // 306
+    "输入密码", // 307
+    "保存并连接", // 308
+    "重新扫描", // 309
+    "正在连接", // 310
+    "已连接到", // 311
+    "您现在可以关闭此页面。", // 312
+    "无法连接到", // 313
+    "点击此处重试", // 314
+    "选项", // 315
+    "选择WiFi", // 316
+    "未找到网络。刷新以重新扫描。", // 317
+    "凭据已保存", // 318
+    "设置XDRGTK密码（最多8个字符）", // 319
+    "设置rabbitears.info用户ID", // 320
+    "设置rabbitears.info密码", // 321
+    "ID", // 322
+    "DHCP", // 323
+    "IP address", // 324
+    "Subnet mask", // 325
+    "Gateway", // 326
+    "直接调谐", // 327
+    "Battery almost empty", // 328
+    "PRESS ANY BUTTON TO CLOSE", // 329
+    "输入设置", // 330
+    "频率数字键盘", // 331
+    "输入", // 332
+    "MODE: 返回", // 333
+    "设备设置", // 334
+    "设备", // 335
+    "屏幕设置", // 336
+    "屏幕", // 337
+    "反转旋钮方向", // 338
+    "光学编码器", // 339
+    "屏幕旋转180°", // 340
+    "反转颜色", // 341
+    "模拟信号表", // 342
+    "恢复出厂设置", // 343
+    "否", // 344
+    "是", // 345
+    "开始校准？", // 346
+    "清除设置和\n已存储的电台？", // 347
+    "松开所有\n按键及触摸屏", // 348
+    "满刻度", // 349
+    "ARS display", // 350
+    "打开 + 莫尔斯", // 351
+    "下载 EiBi 时间表", // 352
+    "下载中", // 353
+    "下载失败", // 354
+    "PI 静噪", // 355
+    "EON TA 切换", // 356
+    "固定", // 357
+    "扫描频谱", "自由", // 358-359
+    "主题编辑", "保存", "重置", "原始", "新增", "编辑", "删除", "通用", "频率", "信号", "指示器", "主色", "次色", "边线", "未选中", "底色", "选中", "高", "低", "失落", "调色", "取消", "空", "名称", // 360-383
+    "方法", "个列表", // 384-385
+    "游戏" // 386
   },
 
   { "Norsk", // Norwegian
@@ -4594,7 +5509,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Feil! Ingen RDS-signal", // 42
     "Softmute FM", // 43
     "Softmute AM", // 44
-    "Pip ved båndkant", // 45
+    "Lydsignaler", // 45
     "Region", // 46
     "Europa", // 47
     "USA", // 48
@@ -4718,14 +5633,14 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Identifikator", // 166
     "Kjøp", // 167
     "Få data", // 168
-    "MW standard\ntrinnstørrelse", // 169
+    "LW/MW standard\ntrinnstørrelse", // 169
     "Tangerine", // 170
     "Ocean", // 171
     "Indigo", // 172
     "Batterialternativer", // 173
     "Vis spenning", // 174
     "Vis prosent", // 175
-    "RT buffring", // 176
+    "Vis rå RT", // 176
     "Hovedinnstillinger", // 177
     "Lydinnstillinger", // 178
     "Skjerminnstillinger", // 179
@@ -4772,7 +5687,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Korriger PI", // 220
     "Signal", // 221
     "Demp lyd under\nskanning", // 222
-    "AIR", // 223
+    "VHF", // 223
     "Hold BAND-knappen i 5 sek", // 224
     "Slå av", // 225
     "Slå av skjerm", // 226
@@ -4849,7 +5764,68 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Auto sommertid med NTP", // 297
     "Angi NTP-tidsforskyvning", // 298
     "Loggbok har over 130 oppføringer.\nLast ned CSV for behandling.", // 299
-    "Canada" // 300
+    "Canada", // 300
+    "Koble denne enheten til et WiFi-nettverk for å aktivere fjernfunksjoner.", // 301
+    "Konfigurer WiFi", // 302
+    "Skjult nettverk", // 303
+    "WiFi-nettverksnavn", // 304
+    "Skriv inn SSID eller velg et nettverk ovenfor", // 305
+    "Passord", // 306
+    "Skriv inn passord", // 307
+    "Lagre og koble til", // 308
+    "Skann på nytt", // 309
+    "Kobler til", // 310
+    "Koblet til", // 311
+    "Du kan nå lukke denne siden.", // 312
+    "Kunne ikke koble til", // 313
+    "Klikk her for å prøve igjen", // 314
+    "Alternativer", // 315
+    "Velg WiFi", // 316
+    "Ingen nettverk funnet. Oppdater for å skanne på nytt.", // 317
+    "Legitimasjon lagret", // 318
+    "Sett XDRGTK-passord (maks. 8 tegn)", // 319
+    "Sett rabbitears.info bruker-ID", // 320
+    "Sett rabbitears.info passord", // 321
+    "ID", // 322
+    "DHCP", // 323
+    "IP address", // 324
+    "Subnet mask", // 325
+    "Gateway", // 326
+    "Direkte innstilling", // 327
+    "Battery almost empty", // 328
+    "PRESS ANY BUTTON TO CLOSE", // 329
+    "Innstillinger for inndata", // 330
+    "Frekvenstastatur", // 331
+    "INNDATA", // 332
+    "MODE: TILBAKE", // 333
+    "Enhetsinnstillinger", // 334
+    "ENHET", // 335
+    "Skjerminnstillinger", // 336
+    "SKJERM", // 337
+    "Snu dreieretning", // 338
+    "Optisk enkoder", // 339
+    "Roter skjermen 180°", // 340
+    "Inverter farger", // 341
+    "Analogt måleinstrument", // 342
+    "Fabrikkinnstillinger", // 343
+    "Nei", // 344
+    "Ja", // 345
+    "Starte kalibrering?", // 346
+    "Slette innstillinger\nog lagrede stasjoner?", // 347
+    "Slipp alle\nkontroller", // 348
+    "Fullt utslag", // 349
+    "ARS display", // 350
+    "På + morse", // 351
+    "Last ned EiBi-sendeplan", // 352
+    "Laster ned", // 353
+    "Nedlasting mislyktes", // 354
+    "PI squelch", // 355
+    "EON TA-bytte", // 356
+    "Fast", // 357
+    "Skanner spektrum", "Fri", // 358-359
+    "Rediger tema", "Lagre", "Nullstill", "Base", "Ny", "Rediger", "Slett", "Generelt", "Frekvens", "Signal", "Indikatorer", "Primær", "Sekundær", "Ramme", "Inaktiv", "Bakgrunn", "Aktiv", "Høy", "Lav", "Bortfall", "Palett", "Forkast", "Tom", "Navn", // 360-383
+    "metode", "lister", // 384-385
+    "Spill" // 386
   },
 
   { "Español", // Spanish
@@ -4897,7 +5873,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "¡Error! Sin señal RDS", // 42
     "Silencio FM", // 43
     "Silencio AM", // 44
-    "Tono en límite de banda", // 45
+    "Señales acústicas", // 45
     "Región", // 46
     "Europa", // 47
     "Estados Unidos", // 48
@@ -5021,14 +5997,14 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Identificador", // 166
     "Compra", // 167
     "Obtener datos", // 168
-    "Paso\npredeterminado AM", // 169
+    "Paso\npredeterminado LW/MW", // 169
     "Mandarina", // 170
     "Océano", // 171
     "Índigo", // 172
     "Opciones de batería", // 173
     "Mostrar voltaje", // 174
     "Mostrar porcentaje", // 175
-    "Buffer RT", // 176
+    "Mostrar RT bruto", // 176
     "Ajustes principales", // 177
     "Ajustes de audio", // 178
     "Ajustes de pantalla", // 179
@@ -5075,7 +6051,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "PI correcto", // 220
     "Señal", // 221
     "Silenciar audio\ndurante escaneo", // 222
-    "AIR", // 223
+    "VHF", // 223
     "Mantener BANDA 5 seg.", // 224
     "Apagar", // 225
     "Apagar pantalla", // 226
@@ -5152,7 +6128,68 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "DST automático (NTP)", // 297
     "Ajustar\ndesplazamiento NTP", // 298
     "El registro tiene +130 entradas.\nDescargue el CSV.", // 299
-    "Canadá" // 300
+    "Canadá", // 300
+    "Conecte este dispositivo a una red WiFi para habilitar las funciones remotas.", // 301
+    "Configurar WiFi", // 302
+    "Red oculta", // 303
+    "Nombre de red WiFi", // 304
+    "Ingrese SSID o seleccione una red arriba", // 305
+    "Contraseña", // 306
+    "Ingrese contraseña", // 307
+    "Guardar y conectar", // 308
+    "Escanear de nuevo", // 309
+    "Conectando a", // 310
+    "Conectado a", // 311
+    "Ahora puede cerrar esta página.", // 312
+    "No se pudo conectar a", // 313
+    "Haga clic aquí para intentar de nuevo", // 314
+    "Opciones", // 315
+    "Seleccionar WiFi", // 316
+    "No se encontraron redes. Actualice para escanear de nuevo.", // 317
+    "Credenciales guardadas", // 318
+    "Establecer contraseña XDRGTK (máx. 8 caracteres)", // 319
+    "Establecer ID de usuario rabbitears.info", // 320
+    "Establecer contraseña rabbitears.info", // 321
+    "ID", // 322
+    "DHCP", // 323
+    "IP address", // 324
+    "Subnet mask", // 325
+    "Gateway", // 326
+    "Sintonización directa", // 327
+    "Battery almost empty", // 328
+    "PRESS ANY BUTTON TO CLOSE", // 329
+    "Ajustes de entrada", // 330
+    "Teclado frecuencia", // 331
+    "ENTRADA", // 332
+    "MODE: VOLVER", // 333
+    "Ajustes del dispositivo", // 334
+    "DISPOSITIVO", // 335
+    "Ajustes de pantalla", // 336
+    "PANTALLA", // 337
+    "Invertir giro", // 338
+    "Codificador óptico", // 339
+    "Girar pantalla 180°", // 340
+    "Invertir colores", // 341
+    "Medidor analógico", // 342
+    "Restablecer de fábrica", // 343
+    "No", // 344
+    "Sí", // 345
+    "¿Iniciar calibración?", // 346
+    "¿Borrar ajustes\ny emisoras guardadas?", // 347
+    "Suelte todos\nlos controles", // 348
+    "Escala completa", // 349
+    "ARS display", // 350
+    "Encendido + morse", // 351
+    "Descargar horario EiBi", // 352
+    "Descargando", // 353
+    "Descarga fallida", // 354
+    "Squelch PI", // 355
+    "Conmutación EON TA", // 356
+    "Fijo", // 357
+    "Barrido de espectro", "Libre", // 358-359
+    "Editor de temas", "Guardar", "Restablecer", "Base", "Crear", "Editar", "Eliminar", "General", "Frecuencia", "Señal", "Indicadores", "Principal", "Secundario", "Marco", "Inactivo", "Fondo", "Activo", "Alto", "Bajo", "Pérdida", "Paleta", "Descartar", "Vacío", "Nombre", // 360-383
+    "método", "listas", // 384-385
+    "Juegos" // 386
   },
 
   { "Português", // Portuguese
@@ -5200,7 +6237,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Erro! Sem sinal RDS", // 42
     "Silenciamento suave FM", // 43
     "Silenciamento suave AM", // 44
-    "Bipe na borda da faixa", // 45
+    "Sinais sonoros", // 45
     "Região", // 46
     "Europa", // 47
     "Estados Unidos", // 48
@@ -5324,14 +6361,14 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Identificador", // 166
     "Compra", // 167
     "Obter dados", // 168
-    "Tamanho padrão\nda etapa AM", // 169
+    "Tamanho padrão\nda etapa LW/MW", // 169
     "Tangerina", // 170
     "Oceano", // 171
     "Índigo", // 172
     "Opções de bateria", // 173
     "Mostrar voltagem", // 174
     "Mostrar porcentagem", // 175
-    "Buffering RT", // 176
+    "Mostrar RT bruto", // 176
     "Configurações principais", // 177
     "Configurações de áudio", // 178
     "Configurações de exibição", // 179
@@ -5378,7 +6415,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "PI correto", // 220
     "Sinal", // 221
     "Mudo áudio\nenquanto procura", // 222
-    "AIR", // 223
+    "VHF", // 223
     "Pressione o botão\nbanda por 5 seg.", // 224
     "Desligar", // 225
     "Tela desligado", // 226
@@ -5455,7 +6492,68 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "DST automático\nno horário NTP", // 297
     "Definir deslocamento\nde tempo NTP", // 298
     "O diário de bordo contém mais de 130 entradas que o espectador não consegue processar. Descarregue o ficheiro CSV para processá-lo.", // 299
-    "Canadá" // 300
+    "Canadá", // 300
+    "Conecte este dispositivo a uma rede WiFi para ativar recursos remotos.", // 301
+    "Configurar WiFi", // 302
+    "Rede oculta", // 303
+    "Nome da rede WiFi", // 304
+    "Digite o SSID ou selecione uma rede acima", // 305
+    "Senha", // 306
+    "Digite a senha", // 307
+    "Salvar e conectar", // 308
+    "Escanear novamente", // 309
+    "Conectando a", // 310
+    "Conectado a", // 311
+    "Agora você pode fechar esta página.", // 312
+    "Não foi possível conectar a", // 313
+    "Clique aqui para tentar novamente", // 314
+    "Opções", // 315
+    "Selecionar WiFi", // 316
+    "Nenhuma rede encontrada. Atualize para escanear novamente.", // 317
+    "Credenciais salvas", // 318
+    "Definir senha XDRGTK (máx. 8 caracteres)", // 319
+    "Definir ID de usuário rabbitears.info", // 320
+    "Definir senha rabbitears.info", // 321
+    "ID", // 322
+    "DHCP", // 323
+    "IP address", // 324
+    "Subnet mask", // 325
+    "Gateway", // 326
+    "Sintonização direta", // 327
+    "Battery almost empty", // 328
+    "PRESS ANY BUTTON TO CLOSE", // 329
+    "Definições de entrada", // 330
+    "Teclado frequência", // 331
+    "ENTRADA", // 332
+    "MODE: VOLTAR", // 333
+    "Definições do aparelho", // 334
+    "APARELHO", // 335
+    "Definições do ecrã", // 336
+    "ECRÃ", // 337
+    "Inverter rotação", // 338
+    "Codificador óptico", // 339
+    "Rodar ecrã 180°", // 340
+    "Inverter cores", // 341
+    "Medidor analógico", // 342
+    "Reposição de fábrica", // 343
+    "Não", // 344
+    "Sim", // 345
+    "Iniciar calibração?", // 346
+    "Apagar definições\ne estações guardadas?", // 347
+    "Solte todos\nos controlos", // 348
+    "Escala completa", // 349
+    "ARS display", // 350
+    "Ligado + morse", // 351
+    "Baixar horário EiBi", // 352
+    "Baixando", // 353
+    "Falha no download", // 354
+    "Squelch PI", // 355
+    "Comutação EON TA", // 356
+    "Fixo", // 357
+    "Varrimento do espectro", "Livre", // 358-359
+    "Editar tema", "Guardar", "Repor", "Base", "Criar", "Editar", "Eliminar", "Geral", "Frequência", "Sinal", "Indicadores", "Principal", "Secundário", "Moldura", "Inativo", "Fundo", "Ativo", "Alto", "Baixo", "Perda", "Paleta", "Descartar", "Vazio", "Nome", // 360-383
+    "método", "listas", // 384-385
+    "Jogos" // 386
   },
 
   { "Srpski", // Serbian
@@ -5503,7 +6601,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Greška! Nema RDS signala!", // 42
     "Softmute FM", // 43
     "Softmute AM", // 44
-    "Pucketanje na\nivici opsega", // 45
+    "Zvučni signali", // 45
     "Region", // 46
     "Evropa", // 47
     "S.A.D.", // 48
@@ -5627,14 +6725,14 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Identifikator", // 166
     "Kupovina", // 167
     "Preuzmi podatke", // 168
-    "MW podrazumevani\nkorak", // 169
+    "LW/MW podrazumevani\nkorak", // 169
     "Tangerine", // 170
     "Okean", // 171
     "Indigo", // 172
     "Opcije baterije", // 173
     "Prikazivanje napona", // 174
     "Prikazivanje procenta", // 175
-    "RT keširanje", // 176
+    "Prikaži sirovi RT", // 176
     "Glavna podešavanja", // 177
     "Audio podešavanja", // 178
     "Podešavanja ekrana", // 179
@@ -5681,7 +6779,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Ispravi PI", // 220
     "Signal", // 221
     "Utišaj zvuk\nu toku skeniranja", // 222
-    "ZRAK", // 223
+    "VHF", // 223
     "5 sekundi pritiska na dugme", // 224
     "Isključivanje", // 225
     "Isključi ekran", // 226
@@ -5758,7 +6856,68 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Auto DST na\nNTP vremenu", // 297
     "Postavite NTP\nvremenski offset", // 298
     "Dnevnik sadrži više od 130 unosa, što viewer ne može obraditi. Preuzmite CSV fajl za obradu.", // 299
-    "Canada" // 300
+    "Canada", // 300
+    "Повежите овај уређај на WiFi мрежу за омогућавање даљинских функција.", // 301
+    "Конфигурација WiFi", // 302
+    "Скривена мрежа", // 303
+    "Назив WiFi мреже", // 304
+    "Унесите SSID или изаберите мрежу изнад", // 305
+    "Лозинка", // 306
+    "Унесите лозинку", // 307
+    "Сачувај и повежи", // 308
+    "Скенирај поново", // 309
+    "Повезивање са", // 310
+    "Повезано са", // 311
+    "Сада можете затворити ову страницу.", // 312
+    "Није могуће повезати се са", // 313
+    "Кликните овде да покушате поново", // 314
+    "Опције", // 315
+    "Изаберите WiFi", // 316
+    "Мреже нису пронађене. Освежите за поновно скенирање.", // 317
+    "Подаци сачувани", // 318
+    "Поставите XDRGTK лозинку (макс. 8 знакова)", // 319
+    "Поставите rabbitears.info корисничко име", // 320
+    "Поставите rabbitears.info лозинку", // 321
+    "ID", // 322
+    "DHCP", // 323
+    "IP address", // 324
+    "Subnet mask", // 325
+    "Gateway", // 326
+    "Директно подешавање", // 327
+    "Battery almost empty", // 328
+    "PRESS ANY BUTTON TO CLOSE", // 329
+    "Podešavanja unosa", // 330
+    "Tastatura frekv.", // 331
+    "UNOS", // 332
+    "MODE: NAZAD", // 333
+    "Podešavanja uređaja", // 334
+    "UREĐAJ", // 335
+    "Podešavanja ekrana", // 336
+    "EKRAN", // 337
+    "Obrni smer enkodera", // 338
+    "Optički enkoder", // 339
+    "Okreni ekran 180°", // 340
+    "Obrni boje", // 341
+    "Analogni merač", // 342
+    "Fabrička podešavanja", // 343
+    "Ne", // 344
+    "Da", // 345
+    "Pokrenuti kalibraciju?", // 346
+    "Obrisati podešavanja\ni sačuvane stanice?", // 347
+    "Otpustite sve\nkontrole", // 348
+    "Pun otklon", // 349
+    "ARS display", // 350
+    "Uključeno + morse", // 351
+    "Preuzmi EiBi raspored", // 352
+    "Preuzimanje", // 353
+    "Preuzimanje neuspelo", // 354
+    "PI squelch", // 355
+    "EON TA prebacivanje", // 356
+    "Fiksno", // 357
+    "Skeniranje spektra", "Slobodno", // 358-359
+    "Uredi temu", "Sačuvaj", "Vrati", "Osnova", "Nova", "Uredi", "Obriši", "Opšte", "Frekvencija", "Signal", "Indikatori", "Glavna", "Sporedna", "Okvir", "Neaktivno", "Pozadina", "Aktivno", "Visoko", "Nisko", "Gubitak", "Paleta", "Odbaci", "Prazno", "Naziv", // 360-383
+    "metoda", "lista", // 384-385
+    "Igre" // 386
   },
 
   { "Suomi", // Finnish
@@ -5806,7 +6965,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Virhe! Ei RDS-signaalia", // 42
     "Softmute FM", // 43
     "Softmute AM", // 44
-    "Ääni rajalla", // 45
+    "Äänimerkit", // 45
     "Alue", // 46
     "Eurooppa", // 47
     "Yhdysvallat", // 48
@@ -5930,14 +7089,14 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Tunniste", // 166
     "Osto", // 167
     "Hanki data", // 168
-    "MW oletusarvoiset askelvälit", // 169
+    "LW/MW oletusarvoiset askelvälit", // 169
     "Mandariini", // 170
     "Meri", // 171
     "Indigo", // 172
     "Akkumääritykset", // 173
     "Näytä jännite", // 174
     "Näytä prosentti", // 175
-    "RT pusku", // 176
+    "Näytä raaka RT", // 176
     "Pään asetukset", // 177
     "Ääniasetukset", // 178
     "Näyttöasetukset", // 179
@@ -5984,7 +7143,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Korjaa PI", // 220
     "Signaali", // 221
     "Hiljennä ääni\nskannauksen aikana", // 222
-    "ILMA", // 223
+    "VHF", // 223
     "5 sekunnin bandinäppäimen\npainallus", // 224
     "Virta pois", // 225
     "Näyttö pois", // 226
@@ -6061,7 +7220,68 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Auto DST\nNTP-ajassa", // 297
     "Aseta\nNTP-aikasiirto", // 298
     "Lokikirja sisältää yli 130 merkintää, joita katselija ei pysty käsittelemään. Lataa CSV-tiedosto sen käsittelemiseksi.", // 299
-    "Kanada" // 300
+    "Kanada", // 300
+    "Yhdistä tämä laite WiFi-verkkoon etäominaisuuksien käyttöön ottamiseksi.", // 301
+    "Määritä WiFi", // 302
+    "Piilotettu verkko", // 303
+    "WiFi-verkon nimi", // 304
+    "Syötä SSID tai valitse verkko ylhäältä", // 305
+    "Salasana", // 306
+    "Syötä salasana", // 307
+    "Tallenna ja yhdistä", // 308
+    "Skannaa uudelleen", // 309
+    "Yhdistetään kohteeseen", // 310
+    "Yhdistetty kohteeseen", // 311
+    "Voit nyt sulkea tämän sivun.", // 312
+    "Ei voitu yhdistää kohteeseen", // 313
+    "Napsauta tästä yrittääksesi uudelleen", // 314
+    "Asetukset", // 315
+    "Valitse WiFi", // 316
+    "Verkkoja ei löydetty. Päivitä skannataksesi uudelleen.", // 317
+    "Tunnukset tallennettu", // 318
+    "Aseta XDRGTK-salasana (enint. 8 merkkiä)", // 319
+    "Aseta rabbitears.info käyttäjätunnus", // 320
+    "Aseta rabbitears.info salasana", // 321
+    "ID", // 322
+    "DHCP", // 323
+    "IP address", // 324
+    "Subnet mask", // 325
+    "Gateway", // 326
+    "Suora viritys", // 327
+    "Battery almost empty", // 328
+    "PRESS ANY BUTTON TO CLOSE", // 329
+    "Syöttöasetukset", // 330
+    "Taajuusnäppäimistö", // 331
+    "SYÖTTÖ", // 332
+    "MODE: TAKAISIN", // 333
+    "Laiteasetukset", // 334
+    "LAITE", // 335
+    "Näyttöasetukset", // 336
+    "NÄYTTÖ", // 337
+    "Käännä kiertosuunta", // 338
+    "Optinen enkooderi", // 339
+    "Käännä näyttöä 180°", // 340
+    "Käänteiset värit", // 341
+    "Analoginen mittari", // 342
+    "Tehdasasetukset", // 343
+    "Ei", // 344
+    "Kyllä", // 345
+    "Aloitetaanko kalibrointi?", // 346
+    "Poistetaanko asetukset\nja tallennetut asemat?", // 347
+    "Vapauta kaikki\nohjaimet", // 348
+    "Täysi asteikko", // 349
+    "ARS display", // 350
+    "Päällä + morse", // 351
+    "Lataa EiBi-aikataulu", // 352
+    "Ladataan", // 353
+    "Lataus epäonnistui", // 354
+    "PI squelch", // 355
+    "EON TA -vaihto", // 356
+    "Kiinteä", // 357
+    "Spektrin haku", "Vapaa", // 358-359
+    "Teemaeditori", "Tallenna", "Palauta", "Pohja", "Uusi", "Muokkaa", "Poista", "Yleiset", "Taajuus", "Signaali", "Ilmaisimet", "Pääväri", "Toissijainen", "Kehys", "Ei käytössä", "Tausta", "Aktiivinen", "Korkea", "Matala", "Katkos", "Paletti", "Hylkää", "Tyhjä", "Nimi", // 360-383
+    "menetelmä", "listaa", // 384-385
+    "Pelit" // 386
   },
 
   { "Dansk", // Danish
@@ -6109,7 +7329,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Fejl! Ingen RDS-signal", // 42
     "Blød dæmpning FM", // 43
     "Blød dæmpning AM", // 44
-    "Beep ved båndkant", // 45
+    "Lydsignaler", // 45
     "Region", // 46
     "Europa", // 47
     "USA", // 48
@@ -6233,14 +7453,14 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Identifikator", // 166
     "Køb", // 167
     "Hent data", // 168
-    "MW-standardtrin", // 169
+    "LW/MW-standardtrin", // 169
     "Tangerine", // 170
     "Hav", // 171
     "Indigo", // 172
     "Batteriindstillinger", // 173
     "Vis spænding", // 174
     "Vis procent", // 175
-    "RT-buffering", // 176
+    "Vis rå RT", // 176
     "Hovedindstillinger", // 177
     "Lydindstillinger", // 178
     "Skærmindstillinger", // 179
@@ -6287,7 +7507,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Korrekt PI", // 220
     "Signal", // 221
     "Lyd dæmpet\nunder scanning", // 222
-    "LUFT", // 223
+    "VHF", // 223
     "5 sek. båndknap-tryk", // 224
     "Sluk", // 225
     "Skærm slukket", // 226
@@ -6364,7 +7584,68 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Auto DST på\nNTP-tid", // 297
     "Indstil NTP-tidsforskel", // 298
     "Logbogen indeholder over 130 poster, som fremviseren ikke kan behandle. Download CSV-filen for at behandle den.", // 299
-    "Canada" // 300
+    "Canada", // 300
+    "Forbind denne enhed til et WiFi-netværk for at aktivere fjernfunktioner.", // 301
+    "Konfigurer WiFi", // 302
+    "Skjult netværk", // 303
+    "WiFi-netværksnavn", // 304
+    "Indtast SSID eller vælg et netværk ovenfor", // 305
+    "Adgangskode", // 306
+    "Indtast adgangskode", // 307
+    "Gem og forbind", // 308
+    "Scan igen", // 309
+    "Forbinder til", // 310
+    "Forbundet til", // 311
+    "Du kan nu lukke denne side.", // 312
+    "Kunne ikke forbinde til", // 313
+    "Klik her for at prøve igen", // 314
+    "Indstillinger", // 315
+    "Vælg WiFi", // 316
+    "Ingen netværk fundet. Opdater for at scanne igen.", // 317
+    "Legitimationsoplysninger gemt", // 318
+    "Indstil XDRGTK-adgangskode (maks. 8 tegn)", // 319
+    "Indstil rabbitears.info bruger-ID", // 320
+    "Indstil rabbitears.info adgangskode", // 321
+    "ID", // 322
+    "DHCP", // 323
+    "IP address", // 324
+    "Subnet mask", // 325
+    "Gateway", // 326
+    "Direkte indstilling", // 327
+    "Battery almost empty", // 328
+    "PRESS ANY BUTTON TO CLOSE", // 329
+    "Indtastningsvalg", // 330
+    "Frekvenstastatur", // 331
+    "INDTAST", // 332
+    "MODE: TILBAGE", // 333
+    "Enhedsindstillinger", // 334
+    "ENHED", // 335
+    "Skærmindstillinger", // 336
+    "SKÆRM", // 337
+    "Vend drejeretning", // 338
+    "Optisk enkoder", // 339
+    "Drej skærmen 180°", // 340
+    "Inverter farver", // 341
+    "Analogt måleinstrument", // 342
+    "Fabriksindstillinger", // 343
+    "Nej", // 344
+    "Ja", // 345
+    "Start kalibrering?", // 346
+    "Slet indstillinger\nog gemte stationer?", // 347
+    "Slip alle\nbetjeningselementer", // 348
+    "Fuldt udslag", // 349
+    "ARS display", // 350
+    "Tændt + morse", // 351
+    "Download EiBi-sendeplan", // 352
+    "Downloader", // 353
+    "Download mislykkedes", // 354
+    "PI squelch", // 355
+    "EON TA-skift", // 356
+    "Fast", // 357
+    "Scanner spektrum", "Fri", // 358-359
+    "Rediger tema", "Gem", "Nulstil", "Basis", "Ny", "Rediger", "Slet", "Generelt", "Frekvens", "Signal", "Indikatorer", "Primær", "Sekundær", "Ramme", "Inaktiv", "Baggrund", "Aktiv", "Høj", "Lav", "Udfald", "Palet", "Kassér", "Tom", "Navn", // 360-383
+    "metode", "lister", // 384-385
+    "Spil" // 386
   },
 
   { "Svenska", // Swedish
@@ -6412,7 +7693,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Fel! Ingen RDS-signal", // 42
     "Softmute FM", // 43
     "Softmute AM", // 44
-    "Pip vid bandkant", // 45
+    "Ljudsignaler", // 45
     "Region", // 46
     "Europa", // 47
     "USA", // 48
@@ -6536,14 +7817,14 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Identifikator", // 166
     "Köp", // 167
     "Få data", // 168
-    "MV standard\nsteglängd", // 169
+    "LV/MV standard\nsteglängd", // 169
     "Tangerine", // 170
     "Ocean", // 171
     "Indigo", // 172
     "Batterialternativ", // 173
     "Visa spänning", // 174
     "Visa procent", // 175
-    "RT buffring", // 176
+    "Visa rå RT", // 176
     "Huvudinställningar", // 177
     "Ljudinställningar", // 178
     "Skärminställningar", // 179
@@ -6590,7 +7871,7 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Korrekt PI", // 220
     "Signal", // 221
     "Tyst under\nskanning", // 222
-    "AIR", // 223
+    "VHF", // 223
     "5 sek. BAND-knapptryck", // 224
     "Stäng av", // 225
     "Stäng av skärm", // 226
@@ -6667,7 +7948,432 @@ static const char* const myLanguage[22][301] PROGMEM = {
     "Auto NTP sommartid", // 297
     "Ange NTP tidszon", // 298
     "Loggboken har mer än 130 poster, vilket visaren inte kan hantera. Ladda ner CSV för behandling.", // 299
-    "Kanada" // 300
+    "Kanada", // 300
+    "Anslut denna enhet till ett WiFi-nätverk för att aktivera fjärrfunktioner.", // 301
+    "Konfigurera WiFi", // 302
+    "Dolt nätverk", // 303
+    "WiFi-nätverksnamn", // 304
+    "Ange SSID eller välj ett nätverk ovan", // 305
+    "Lösenord", // 306
+    "Ange lösenord", // 307
+    "Spara och anslut", // 308
+    "Skanna igen", // 309
+    "Ansluter till", // 310
+    "Ansluten till", // 311
+    "Du kan nu stänga denna sida.", // 312
+    "Kunde inte ansluta till", // 313
+    "Klicka här för att försöka igen", // 314
+    "Alternativ", // 315
+    "Välj WiFi", // 316
+    "Inga nätverk hittades. Uppdatera för att skanna igen.", // 317
+    "Uppgifter sparade", // 318
+    "Ställ in XDRGTK-lösenord (max. 8 tecken)", // 319
+    "Ställ in rabbitears.info användar-ID", // 320
+    "Ställ in rabbitears.info lösenord", // 321
+    "ID", // 322
+    "DHCP", // 323
+    "IP address", // 324
+    "Subnet mask", // 325
+    "Gateway", // 326
+    "Direktinställning", // 327
+    "Battery almost empty", // 328
+    "PRESS ANY BUTTON TO CLOSE", // 329
+    "Inmatningsinställningar", // 330
+    "Frekvenstangentbord", // 331
+    "INMATNING", // 332
+    "MODE: TILLBAKA", // 333
+    "Enhetsinställningar", // 334
+    "ENHET", // 335
+    "Skärminställningar", // 336
+    "SKÄRM", // 337
+    "Vänd vridriktning", // 338
+    "Optisk enkoder", // 339
+    "Rotera skärmen 180°", // 340
+    "Invertera färger", // 341
+    "Analog mätare", // 342
+    "Fabriksinställningar", // 343
+    "Nej", // 344
+    "Ja", // 345
+    "Starta kalibrering?", // 346
+    "Radera inställningar\noch sparade stationer?", // 347
+    "Släpp alla\nreglage", // 348
+    "Fullt utslag", // 349
+    "ARS display", // 350
+    "På + morse", // 351
+    "Hämta EiBi-schema", // 352
+    "Hämtar", // 353
+    "Hämtning misslyckades", // 354
+    "PI brusspärr", // 355
+    "EON TA-växling", // 356
+    "Fast", // 357
+    "Skannar spektrum", "Fri", // 358-359
+    "Redigera tema", "Spara", "Återställ", "Bas", "Ny", "Redigera", "Ta bort", "Allmänt", "Frekvens", "Signal", "Indikatorer", "Primär", "Sekundär", "Ram", "Inaktiv", "Bakgrund", "Aktiv", "Hög", "Låg", "Bortfall", "Palett", "Förkasta", "Tom", "Namn", // 360-383
+    "metod", "listor", // 384-385
+    "Spel" // 386
+  },
+
+  { "Gaeilge", // Irish
+    "Treo an rothlóra athraithe", // 1
+    "Scaoil an cnaipe, le do thoil", // 2
+    "Scáileán iompaithe", // 3
+    "Calabraigh an méadar analógach", // 4
+    "Mód USB", // 5
+    "Ionchódóir socraithe mar optúil", // 6
+    "Ionchódóir socraithe mar chaighdeánach", // 7
+    "Glacadóir FM/AM", // 8
+    "Tiúnóir: !Dada!", // 9
+    "Airde fuaime", // 10
+    "Tiontaire", // 11
+    "Imeall an bhanna íseal", // 12
+    "Imeall an bhanna ard", // 13
+    "Fritháireamh Leibhéil FM RF", // 14
+    "Tairseach steiréó", // 15
+    "Cúinne High Cut", // 16
+    "Tairseach Highcut", // 17
+    "Tairseach leibhéil ísil", // 18
+    "Gile", // 19
+    "Socraigh an airde fuaime", // 20
+    "Fritháireamh an tiontaire", // 21
+    "Imeall an bhanna íseal", // 22
+    "Imeall an bhanna ard", // 23
+    "Fritháireamh leibhéil", // 24
+    "Tairseach deighilte steiréó", // 25
+    "Minicíocht cúinne High Cut", // 26
+    "Tairseach High Cut", // 27
+    "Tairseach leibhéil ísil", // 28
+    "Gile an taispeána", // 29
+    "As", // 30
+    "Air", // 31
+    "BRÚIGH 'MODE' LE hIMEACHT AGUS LE STÓRÁIL", // 32
+    "BRÚIGH 'BAND' LE DÚNADH", // 33
+    "AG SCANADH...", // 34
+    "Níor braitheadh tiúnóir ar bith", // 35
+    "Gnóthachan aeróige AM", // 36
+    "FM AGC", // 37
+    "Taispeáin earráidí RDS", // 38
+    "Teanga", // 39
+    "Roghnaigh teanga", // 40
+    "PI faoi ghlas / CT sioncronaithe", // 41
+    "Earráid! Gan comhartha RDS", // 42
+    "Múchadh bog (Softmute) FM", // 43
+    "Múchadh bog (Softmute) AM", // 44
+    "Aiseolas fuaime", // 45
+    "Réigiún", // 46
+    "An Eoraip", // 47
+    "SAM", // 48
+    "Taispeáin fo-líne in RDS", // 49
+    "PS amháin", // 50
+    "Wi-Fi gníomhach", // 51
+    "Cumraigh Wi-Fi", // 52
+    "Ceangail le: ", // 53
+    "le Wi-Fi a chumrú", // 54
+    "Ag iarraidh ceangal le Wi-Fi", // 55
+    "THEIP AIR!", // 56
+    "CEANGAILTE!", // 57
+    "IP Cliaint don liosta stáisiún", // 58
+    "Taispeáin tonnfhad SW", // 59
+    "Scagaire RDS", // 60
+    "Taispeáin earráidí PI", // 61
+    "Úsáid scuailse", // 62
+    "Méadar leibhéil fuaime", // 63
+    "AM Noise blanker", // 64
+    "FM Noise blanker", // 65
+    "Socruithe réamhshocraithe lódáilte", // 66
+    "Aschur fuaime", // 67
+    "Ceadaigh tiúnadh gan an\ntaispeánach coigiltis a mhúchadh", // 68
+    "Inbhartaigh dathanna an taispeána", // 69
+    "Maidir leis an bhogearra", // 70
+    "Príomhchód:", // 71
+    "Rannpháirtithe:", // 72
+    "Anaithnid", // 73
+    "Roghanna an taispeánaiga choigiltis", // 74
+    "Cumhacht as go huathoibríoch", // 75
+    "Múch an scáileán", // 76
+    "Téama", // 77
+    "Craiceann", // 78
+    "Feidhmchláir a braitheadh", // 79
+    "Min.", // 80
+    "Luas dinimiciúil SPI", // 81
+    "Íogaireacht scanta", // 82
+    "DADA", // 83
+    "Leagan an bhogearra", // 84
+    "Cló na minicíochta", // 85
+    "Uathoibríoch", // 86
+    "Níl AF ar fáil", // 87
+    "Níl EON ar fáil", // 88
+    "Níl RT+ ar fáil", // 89
+    "Céimréim réamhshocraithe FM", // 90
+    "Taispeánach coigiltis", // 91
+    "Soic", // 92
+    "Mód an chloig", // 93
+    "Gile 1%", // 94
+    "Gile 25%", // 95
+    "Gile 50%", // 96
+    "Fritháireamh Leibhéil AM RF", // 97
+    "Aonad an mhéadair chomhartha", // 98
+    "Úsáid AF", // 99
+    "Roghnaigh Banna FM", // 100
+    "Roghnaigh Banna AM", // 101
+    "LW", // 102
+    "MW", // 103
+    "SW", // 104
+    "FM", // 105
+    "OIRT", // 106
+    "Ná múscail an scáileán le linn tiúnadh", // 107
+    "Roghnóir múnla", // 108
+    "Bonn", // 109
+    "Inaistrithe", // 110
+    "Inaistrithe (teagmháil)", // 111
+    "Teideal", // 112
+    "Albam", // 113
+    "Rian", // 114
+    "Ealaíontóir", // 115
+    "Comhdhéanamh", // 116
+    "Gluaiseacht", // 117
+    "Stiúrthóir", // 118
+    "Cumadóir", // 119
+    "Banna", // 120
+    "Nóta", // 121
+    "Seánra", // 122
+    "Nuacht", // 123
+    "Nuacht áitiúil", // 124
+    "Margadh stoc", // 125
+    "Spórt", // 126
+    "Crannchur", // 127
+    "Horoscóp", // 128
+    "Caitheamh Aimsire", // 129
+    "Sláinte", // 130
+    "Imeacht", // 131
+    "Radharc", // 132
+    "Cineama", // 133
+    "Teilifís", // 134
+    "Dáta/Am", // 135
+    "Aimsir", // 136
+    "Trácht", // 137
+    "Aláram", // 138
+    "Fógraíocht", // 139
+    "Suíomh gréasáin", // 140
+    "Eile", // 141
+    "PS Gearr", // 142
+    "PS Fada", // 143
+    "Anois", // 144
+    "Ar aghaidh", // 145
+    "Cuid", // 146
+    "Láithreoir", // 147
+    "Eagarthóir", // 148
+    "Minicíocht", // 149
+    "Príomhleathanach", // 150
+    "Fo-chainéal", // 151
+    "Líne chabhrach", // 152
+    "Fón an stiúideo", // 153
+    "Fón", // 154
+    "SMS an stiúideo", // 155
+    "SMS", // 156
+    "Ríomhphost cabhrach", // 157
+    "Ríomhphost an stiúideo", // 158
+    "Ríomhphost", // 159
+    "Comhrá", // 160
+    "Ionad comhrá", // 161
+    "Ceist vótála", // 162
+    "Ionad vótála", // 163
+    "Áit", // 164
+    "Coinne", // 165
+    "Aitheantóir", // 166
+    "Ceannach", // 167
+    "Faigh sonraí", // 168
+    "Céimréim réamhshocraithe LW/MW", // 169
+    "Oráisteach", // 170
+    "Aigéan", // 171
+    "Indigó", // 172
+    "Roghanna ceallraí", // 173
+    "Taispeáin voltas", // 174
+    "Taispeáin céatadán", // 175
+    "Taispeáin RT amh", // 176
+    "Príomhshocruithe", // 177
+    "Socruithe fuaime", // 178
+    "Socruithe taispeána", // 179
+    "Socruithe RDS", // 180
+    "Socruithe FM", // 181
+    "Socruithe AM", // 182
+    "Nascacht & clog", // 183
+    "BRÚIGH 'MODE' LE hARMHILLEADH", // 184
+    "Braitheadóir CoChannel", // 185
+    "Íogaireacht an bhraitheadóra\nCoChannel", // 186
+    "Tairseach an bhraitheadóra\nCoChannel", // 187
+    "Áiritheoir an bhraitheadóra\nCoChannel", // 188
+    "PRÍOMH", // 189
+    "FUAIM", // 190
+    "TAISPEÁINT", // 191
+    "RDS", // 192
+    "FM", // 193
+    "AM", // 194
+    "NASC", // 195
+    "MÓD DX", // 196
+    "CUIMHNE UATH.", // 197
+    "AM AGC", // 198
+    "Dí-bhéim FM", // 199
+    "Beag", // 200
+    "Mór", // 201
+    "Uile", // 202
+    "PS Tapa", // 203
+    "Réamhshocrú", // 204
+    "Múch an scáileán ar\nnasc XDRGTK", // 205
+    "Feabhsú steiréó FMSI", // 206
+    "Níl an fheidhm seo ar fáil\nach amháin ar TEF6687/6689!", // 207
+    "Níl an fheidhm seo ar fáil\nar an chraiceann roghnaithe!", // 208
+    "Tosaigh ag scanadh\nchainéil chuimhne", // 209
+    "Stad de scanadh\nchainéil chuimhne", // 210
+    "Am feithimh", // 211
+    "Tosaigh scanadh DX", // 212
+    "Roghanna FM DX", // 213
+    "Tobscoir! Tá an tús-chainéal\nmar chainéal le bacadh.", // 214
+    "Sórtáil uathoibríoch AF", // 215
+    "Cainéil chuimhne", // 216
+    "Eisigh", // 217
+    "Amháin", // 218
+    "Cealaigh scanadh go huathoibríoch", // 219
+    "Ceartaigh PI", // 220
+    "Comhartha", // 221
+    "Múch an fhuaim\nle linn scanta", // 222
+    "VHF", // 223
+    "Brúigh an cnaipe banna ar feadh 5 shoic.", // 224
+    "Cumhacht as", // 225
+    "Scáileán as", // 226
+    "Díchumasaithe", // 227
+    "Dada", // 228
+    "Nuacht", // 229
+    "Cúrsaí Reatha", // 230
+    "Faisnéis", // 231
+    "Spórt", // 232
+    "Oideachas", // 233
+    "Dráma", // 234
+    "Cultúr", // 235
+    "Eolaíocht", // 236
+    "Éagsúil", // 237
+    "Ceol Pop", // 238
+    "Ceol Rock", // 239
+    "Ceol Éasca", // 240
+    "Ceol Clasaiceach Éadrom", // 241
+    "Ceol Clasaiceach Trom", // 242
+    "Ceol Eile", // 243
+    "Aimsir", // 244
+    "Airgeadas", // 245
+    "Cláir do Pháistí", // 246
+    "Cúrsaí Sóisialta", // 247
+    "Creideamh", // 248
+    "Glaonna Gutháin", // 249
+    "Taisteal", // 250
+    "Caitheamh Aimsire", // 251
+    "Snagcheol", // 252
+    "Ceol Tuaithe", // 253
+    "Ceol Náisiúnta", // 254
+    "Seancheol", // 255
+    "Ceol Tíre", // 256
+    "Faisnéisnéis", // 257
+    "Tástáil Aláraim", // 258
+    "Aláram!!!", // 259
+    "Túsach", // 260
+    "I gcónaí", // 261
+    "Taispeáin an clog", // 262
+    "Taispeáin PS fada", // 263
+    "Minicíocht tosaigh", // 264
+    "Minicíocht stad", // 265
+    "Cainéal cuimhne tosaigh", // 266
+    "Cainéal cuimhne stad", // 267
+    "Ná stóráil ach le RDS", // 268
+    "Tosaigh cuimhne uathoibríoch", // 269
+    "Cuimhne uathoibríoch", // 270
+    "ID an liosta stáisiún", // 271
+    "Aimsithe", // 272
+    "Tobscoir! Cainéil chuimhne lán", // 273
+    "Tobscoir! Brúigh an t-úsáideoir cnaipe", // 274
+    "Scanadh críochnaithe gan earráid", // 275
+    "Glan cainéil chuimhne", // 276
+    "glanta", // 277
+    "Cosc ar dhúblach PI", // 278
+    "Raon", // 279
+    "Iomlán", // 280
+    "Am feithimh ar\nchomhartha amháin", // 281
+    "Brúigh an cúinne aibhsithe", // 282
+    "Chun an scáileán teagmhála a chalabrú", // 283
+    "Coinnigh an cnaipe BW le\nstad a chur leis an scanóir DX", // 284
+    "Roghnaigh Leithead Banna", // 285
+    "Do logleabhar", // 286
+    "Íoslódáil an logleabhar", // 287
+    "Tá an logleabhar folamh", // 288
+    "Go dtí an bun", // 289
+    "Iontráil curtha\nleis an logleabhar", // 290
+    "Earráid agus iontráil\ná cur leis an logleabhar", // 291
+    "Glan an logleabhar", // 292
+    "Logleabhar glanta", // 293
+    "Theip ar an ghlanadh", // 294
+    "Ní féidir iontráil a chur leis!\nTá an logleabhar lán!", // 295
+    "Logálaí uathoibríoch", // 296
+    "DST uathoibríoch ar am NTP", // 297
+    "Socraigh fritháireamh ama NTP", // 298
+    "Tá os cionn 130 iontráil sa logleabhar, rud nach féidir leis an amharcóir a láimhseáil. Íoslódáil an comhad CSV le do thoil.", // 299
+    "Ceanada", // 300
+    "Ceangail an gléas seo le líonra Wi-Fi le gnéithe cianda a chumasú.", // 301
+    "Cumraigh Wi-Fi", // 302
+    "Líonra i bhfolach", // 303
+    "Ainm an Líonra Wi-Fi", // 304
+    "Iontráil SSID nó tapáil líonra thuas", // 305
+    "Pasfhocal", // 306
+    "Iontráil an pasfhocal", // 307
+    "Sábháil agus Ceangail", // 308
+    "Scan arís", // 309
+    "Ag ceangal le", // 310
+    "Ceangailte le", // 311
+    "Is féidir leat an leathanach seo a dhúnadh anois.", // 312
+    "Níorbh fhéidir ceangal le", // 313
+    "Cliceáil anseo le triail eile a bhaint as", // 314
+    "Roghanna", // 315
+    "Roghnaigh Wi-Fi", // 316
+    "Níor aimsíodh líonra ar bith. Athnuachan le scanadh arís.", // 317
+    "Dintiúir Sábháilte", // 318
+    "Socraigh pasfhocal XDRGTK (uas. 8 gcarachtar)", // 319
+    "Socraigh ID úsáideora rabbitears.info live bandscan", // 320
+    "Socraigh pasfhocal rabbitears.info", // 321
+    "ID", // 322
+    "DHCP", // 323
+    "IP address", // 324
+    "Subnet mask", // 325
+    "Gateway", // 326
+    "Tiúnadh díreach", // 327
+    "Battery almost empty", // 328
+    "PRESS ANY BUTTON TO CLOSE", // 329
+    "Socruithe ionchuir", // 330
+    "Eochracha minicíochta", // 331
+    "IONCHUR", // 332
+    "MODE: AR AIS", // 333
+    "Socruithe gléis", // 334
+    "GLÉAS", // 335
+    "Socruithe scáileáin", // 336
+    "SCÁILEÁN", // 337
+    "Aisiompaigh rothlú", // 338
+    "Ionchódóir optúil", // 339
+    "Rothlaigh scáileán 180°", // 340
+    "Aisiompaigh dathanna", // 341
+    "Méadar analógach", // 342
+    "Athshocrú monarchan", // 343
+    "Níl", // 344
+    "Tá", // 345
+    "Tosaigh calabrú?", // 346
+    "Scrios socruithe\nagus stáisiúin shábháilte?", // 347
+    "Scaoil na rialtáin\ngo léir", // 348
+    "Lánscála", // 349
+    "ARS display", // 350
+    "Air + morse", // 351
+    "Íoslódáil sceideal EiBi", // 352
+    "Á íoslódáil", // 353
+    "Theip ar an íoslódáil", // 354
+    "Scuailse PI", // 355
+    "Athrú EON TA", // 356
+    "Socraithe", // 357
+    "Speictream á scanadh", "Saor", // 358-359
+    "Eagarthóir téama", "Sábháil", "Athshocraigh", "Bonn", "Nua", "Cuir in eagar", "Scrios", "Ginearálta", "Minicíocht", "Comhartha", "Táscairí", "Príomhúil", "Tánaisteach", "Fráma", "Neamhghníomhach", "Cúlra", "Gníomhach", "Ard", "Íseal", "Caillteanas", "Pailéad", "Cuir ar ceal", "Folamh", "Ainm", // 360-383
+    "modh", "liosta", // 384-385
+    "Cluichí" // 386
   }
 };
 #endif
